@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pitch to Us | IRA Consulting & Advisors LLP</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+
+    .footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: radial-gradient(circle at 25% 20%, rgba(212,160,23,0.25), transparent 70%),
+                  radial-gradient(circle at 75% 80%, rgba(14,76,146,0.25), transparent 70%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: #1f2937;
+    }
+
+    /* ===== Pitch Intro Section ===== */
+    .pitch-intro {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 120px 40px 60px;
+      background: #fafafa;
+      text-align: left;
+    }
+
+    .pitch-intro-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      width: 100%;
+      gap: 40px;
+    }
+
+    .pitch-intro .text-part {
+      flex: 1;
+    }
+
+    .pitch-intro h1 {
+      font-size: 2.5rem;
+      color: #222;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .pitch-intro p {
+      font-size: 1.1rem;
+      color: #555;
+      margin: 0;
+    }
+
+    .pitch-intro .image-part {
+      flex: 0 0 120px;
+      text-align: right;
+    }
+
+    .pitch-intro .lamp-img {
+      width: 120px;
+      height: auto;
+      animation: floatLamp 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatLamp {
+      from { transform: translateY(0); }
+      to { transform: translateY(-8px); }
+    }
+
+    @media (max-width: 768px) {
+      .pitch-intro-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .pitch-intro .image-part {
+        margin-top: 20px;
+        text-align: center;
+      }
+    }
+
+    /* ===== Existing Page Styles ===== */
+    .page-content {
+      display: flex;
+      justify-content: center;
+      padding: 60px 16px 40px;
+    }
+
+    .wrapper {
+      width: 92%;
+      max-width: 980px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.82);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      border: 1px solid rgba(212,160,23,0.4);
+      box-shadow: 0 18px 55px rgba(0,0,0,0.12);
+      padding: 45px 50px;
+      animation: fadeUp 0.8s ease;
+    }
+
+    h1.title {
+      text-align: center;
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: #1c1c1c;
+      margin-bottom: 25px;
+    }
+
+    h1.title::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      margin: 10px auto 0;
+      background: linear-gradient(90deg, #d4a017, #b68c10);
+      border-radius: 4px;
+    }
+
+    h3.section-title {
+      margin: 18px 0 14px;
+      font-size: 1.15rem;
+      color: #0e4c92;
+      font-weight: 600;
+    }
+
+    label {
+      font-size: 0.9rem;
+      color: #333;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(17,24,39,0.08);
+      font-size: 15px;
+      color: #1a1a1a;
+      background: #fff;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    form .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    form .full {
+      grid-column: 1 / -1;
+    }
+
+    .upload-btn {
+      display: inline-block;
+      padding: 9px 12px;
+      border: 1px dashed rgba(17,24,39,0.2);
+      border-radius: 8px;
+      background: transparent;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .muted-note {
+      color: #666;
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    .submit-row {
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    .submit-btn {
+      background: linear-gradient(90deg, #b68c10, #0e4c92);
+      color: #fff;
+      border: none;
+      padding: 14px 24px;
+      font-size: 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      opacity: 0.9;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 850px) {
+      form .row { grid-template-columns: 1fr; }
+      .card { padding: 30px 26px; }
+    }
+
+
+    .pitch-intro .image-part {
+  flex: 0 0 120px;
+  text-align: right;
+}
+
+.pitch-intro .lamp-img {
+  width: 340px;
+  height: auto;
+}
+
+    
+  </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-container">
+    <div class="logo-area">
+      <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo">
+    </div>
+
+    <nav class="nav">
+      <ul class="menu">
+        <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+          </ul>
+          </nav>
+
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="close-btn" id="closeMenu">&times;</div>
+    <ul>
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="our philosophy.html">About Us</a></li>
+      <li><a href="Overview.html">Investment Banking</a></li>
+      <li><a href="Equity Capital Markets.html">Transaction</a></li>
+      <li><a href="Broking.html">Institutional Equities</a></li>
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="Pitch to us.html">Pitch to Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===== INTRO SECTION ===== -->
+<section class="pitch-intro">
+  <div class="pitch-intro-content">
+    <div class="text-part">
+      <h1>Let us know what you're working on</h1>
+      <p>We're looking for people working on bold ideas.</p>
+    </div>
+<div class="image-part">
+  <img src="Pitch us image.PNG" class="lamp-img" alt="Lantern Light">
+</div>
+  </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="page-content">
+  <div class="wrapper">
+    <div class="card">
+      <h1 class="title">PITCH TO US</h1>
+      <!-- === FORM === -->
+      <form id="pitchForm" novalidate>
+        <h3 class="section-title">Founder Details</h3>
+        <div class="row">
+          <div class="full">
+            <label>Name *</label>
+            <input type="text" placeholder="Founder full name" required />
+          </div>
+          <div>
+            <label>Phone *</label>
+            <input type="text" placeholder="+91 9876543210" required />
+          </div>
+          <div>
+            <label>Email *</label>
+            <input type="email" placeholder="name@company.com" required />
+          </div>
+          <div class="full">
+            <label>LinkedIn Profile</label>
+            <input type="text" placeholder="https://linkedin.com/in/username" />
+          </div>
+        </div>
+
+        <h3 class="section-title">Company Details</h3>
+        <div class="row">
+          <div class="full">
+            <label>Company Name *</label>
+            <input type="text" required placeholder="Your company name" />
+          </div>
+          <div>
+            <label>Founding Year *</label>
+            <input type="number" required placeholder="2022" />
+          </div>
+          <div>
+            <label>Location *</label>
+            <input type="text" required placeholder="Mumbai, India" />
+          </div>
+          <div class="full">
+            <label>Elevator Pitch *</label>
+            <input maxlength="140" required placeholder="One-sentence summary" />
+          </div>
+          <div class="full">
+            <label>Pitch Deck</label>
+            <label class="upload-btn" for="pitchDeckInput">📁 Upload File</label>
+            <input id="pitchDeckInput" type="file" accept=".pdf,.ppt,.pptx,.docx" style="display:none" />
+            <div class="muted-note">Max file size: 10MB</div>
+          </div>
+        </div>
+
+        <h3 class="section-title">Fundraise Details</h3>
+        <div class="row">
+          <div class="full">
+            <label>How much are you raising? *</label>
+            <input type="text" required placeholder="e.g., USD 500,000" />
+          </div>
+          <div>
+            <label>Type of Funding *</label>
+            <select required>
+              <option value="">Select</option>
+              <option>Equity</option>
+              <option>Debt</option>
+              <option>M & A</option>
+            </select>
+          </div>
+          <div>
+            <label>Stage *</label>
+              <select required>
+              <option value="">Select</option>
+              <option>Pre ipo</option>
+              <option>Early Stage</option>
+              <option>Growth Stage</option>
+            </select>
+
+          </div>
+        </div>
+
+        <div class="submit-row">
+          <button class="submit-btn" type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- ===== NEWSLETTER SECTION ===== -->
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <h2>Subscribe to our Newsletter</h2>
+    <p>Stay updated with the latest news and insights from our team.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+<script>
+document.getElementById("pitchForm").addEventListener("submit", async function(e){
+  e.preventDefault();
+  const fd = new FormData(this);
+
+  const res = await fetch("http://localhost:5000/api/pitch", {
+    method: "POST",
+    body: fd
+  });
+
+  const data = await res.json();
+  alert(data.message || data.error);
+});
+</script>
+</script>
+
+
+</body>
+</html>

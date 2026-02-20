@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leadership Team | IRA Consulting & Advisors LLP</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+
+  <style>
+    .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+    /* ===== Background same as Equity Capital Markets ===== */
+    body {
+      font-family: "Inter", sans-serif;
+      margin: 0;
+      background: radial-gradient(circle at 20% 30%, rgba(212,160,23,0.25), transparent 70%),
+                  radial-gradient(circle at 80% 70%, rgba(14,76,146,0.25), transparent 70%),
+                  linear-gradient(120deg, #faf8ef, #ffffff);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* ===== Team Banner Section ===== */
+    .team-banner {
+      position: relative;
+      width: 100%;
+      height: 380px;
+      background: url('Boards of director.JPG') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    .team-banner-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(14, 76, 146, 0.75);
+      z-index: 1;
+    }
+
+    .team-banner-content {
+      position: relative;
+      z-index: 2;
+      max-width: 850px;
+      padding: 0 20px;
+    }
+
+    .team-banner-content h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    .team-banner-content p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    /* ===== Leadership Section ===== */
+    .leadership-section {
+      padding: 120px 20px 100px;
+      position: relative;
+    }
+
+    .leadership-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .founders-section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #0e4c92;
+      margin-bottom: 50px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ===== Common Grid for Founders & Team ===== */
+    .founders-grid, .team-grid {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    /* Create stacking context for cards */
+    .team-grid {
+    position: relative;
+    }
+
+
+    .founder-card, .team-card {
+      background: transparent;
+      border: none;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+/* Default card layer */
+.team-card {
+  position: relative;
+  z-index: 1;
+}
+
+/* When hovering inside grid, reset all cards */
+.team-grid:hover .team-card {
+  z-index: 1;
+}
+
+/* Bring ONLY hovered card above others */
+.team-grid:hover .team-card:hover {
+  z-index: 9999;
+}
+
+    /* ===== Image Container ===== */
+    .founder-media {
+      position: relative;
+      width: 340px;
+      height: 340px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    }
+
+.team-media {
+  width: 340px;     /* increased */
+  height: 340px;    /* increased */
+  border-radius: 18px;
+  overflow: visible;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+    .founder-media img, .team-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .founder-card:hover .founder-media img,
+    .team-card:hover .team-media img {
+      transform: scale(1.05);
+    }
+
+    /* ===== Social Overlay (LinkedIn + Mail) ===== */
+    .social-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(14, 76, 146, 0.7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .founder-card:hover .social-overlay,
+    .team-card:hover .social-overlay {
+      opacity: 1;
+    }
+
+    .social-icon {
+      color: white;
+      font-size: 1.6rem;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      padding: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .social-icon:hover {
+      background: white;
+      color: #0e4c92;
+    }
+
+    /* ===== Info Below Each Image ===== */
+    .founder-info, .team-info {
+      margin-top: 15px;
+    }
+
+    .founder-info h3, .team-info h4 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #0e4c92;
+      margin-bottom: 4px;
+    }
+
+    .founder-info p, .team-info p {
+      color: #555;
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 992px) {
+      .founders-grid, .team-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+      .founder-media, .team-media {
+        width: 90%;
+        height: auto;
+      }
+    }
+
+    .footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+/* ===== SUMMARY PANEL (BIGGER THAN IMAGE) ===== */
+.summary-panel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 420px;        /* BIGGER */
+  height: 420px;       /* BIGGER */
+
+  transform: translate(-50%, -50%) scale(0.85);
+  background: linear-gradient(135deg, #e0e1e3, #143f6b);
+  color: #fff;
+
+  padding: 36px;
+  border-radius: 22px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+
+  opacity: 0;
+  z-index: 999;
+  pointer-events: none;
+
+  transition: 
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+/* SHOW SUMMARY ON HOVER */
+.team-card:hover .summary-panel {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: auto;
+}
+
+/* Soft close delay */
+.team-card .summary-panel {
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease,
+    visibility 0s linear 0.15s; /* delay close */
+  visibility: hidden;
+}
+
+.team-card:hover .summary-panel,
+.summary-panel:hover {
+  visibility: visible;
+  transition-delay: 0s; /* open immediately */
+}
+
+/* Mobile behavior */
+@media (hover: none) and (pointer: coarse) {
+  .team-card .summary-panel {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.95);
+    pointer-events: none;
+  }
+
+  .team-card.is-open .summary-panel {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    pointer-events: auto;
+  }
+}
+
+/* Default: centered */
+.summary-panel {
+  left: 50%;
+}
+
+/* Open to LEFT for right-side cards */
+.team-card.align-left .summary-panel {
+  left: auto;
+  right: 50%;
+  transform: translate(50%, -50%) scale(0.85);
+}
+
+.team-card.align-left:hover .summary-panel,
+.team-card.align-left .summary-panel:hover {
+  transform: translate(50%, -50%) scale(1);
+}
+
+
+/* ===== FINAL SUMMARY ALIGNMENT FIX ===== */
+
+.summary-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;     /* vertical centering */
+  align-items: flex-start;     /* text stays left-aligned */
+  padding: 40px 42px;
+}
+
+/* Name */
+.summary-panel h4 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+/* Divider under name */
+.summary-panel h4::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 2px;
+  background: rgba(255,255,255,0.35);
+  margin-top: 12px;
+}
+
+/* Paragraph */
+.summary-panel p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  font-weight: 400;
+  color: rgba(255,255,255,0.92);
+  max-width: 360px;
+  margin: 0 0 30px 0;
+}
+
+/* ===== SOCIAL ICONS – CENTERED ===== */
+.summary-panel .social-icons {
+  width: 100%;
+  display: flex;
+  justify-content: center;     /* CENTER icons */
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.summary-panel .social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== SUMMARY PARAGRAPH – JUSTIFIED LIKE PHILOSOPHY ===== */
+
+.summary-panel p {
+  text-align: justify;              /* KEY: justify like philosophy */
+  text-justify: inter-word;
+
+  font-size: 1.05rem;
+  line-height: 1.8;                 /* editorial spacing */
+  font-weight: 400;
+
+  color: rgba(255,255,255,0.92);
+  max-width: 360px;                 /* clean line length */
+  margin: 0 0 30px 0;
+}
+
+
+/* ===== SUMMARY SOCIAL ICONS – BIGGER & CLEAN ===== */
+
+.summary-panel .social-icons a {
+  font-size: 1.6rem;        /* BIGGER icons */
+  text-decoration: none;   /* REMOVE underline */
+  color: #ffffff;
+}
+
+.summary-panel .social-icons a i {
+  font-size: 1.6rem;        /* Ensure icon itself is large */
+}
+
+/* Optional: nicer hover effect */
+.summary-panel .social-icons a:hover {
+  color: #e0e0e0;
+  text-decoration: none;   /* Keep underline off on hover */
+}
+
+/* =====================================
+   BOARDS OF ADVISORS – FORCE 2x2 GRID
+   ===================================== */
+
+/* Replace flex with grid */
+.team-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 60px 50px !important;   /* row-gap | column-gap */
+  justify-items: center;
+  align-items: start;
+}
+
+/* Ensure all cards are same width */
+.team-card {
+  width: 340px;   /* EXACT image width */
+}
+
+/* Center the grid container */
+.leadership-section .container {
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive: stack nicely on mobile */
+@media (max-width: 992px) {
+  .team-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== BOARDS OF ADVISORS – SPACING FIX ===== */
+
+/* Increase space between cards */
+.team-grid {
+  gap: 90px 80px !important;   /* row-gap | column-gap */
+}
+
+/* Add a little breathing room around the whole grid */
+.leadership-section {
+  padding-top: 140px !important;
+  padding-bottom: 140px !important;
+}
+
+/* Optional: slightly reduce card shadow so space feels lighter */
+.team-card {
+  transition: transform 0.3s ease;
+}
+/* =====================================
+   BOARDS OF ADVISORS – MAX SPACING FIX
+   ===================================== */
+
+/* Let grid breathe horizontally */
+.leadership-section .container {
+  max-width: 1400px !important;   /* was 1200 */
+  padding-left: 60px !important;
+  padding-right: 60px !important;
+}
+
+/* MASSIVE, visible spacing */
+.team-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  column-gap: 160px !important;   /* LEFT–RIGHT space */
+  row-gap: 120px !important;      /* TOP–BOTTOM space */
+  justify-items: center;
+  align-items: start;
+}
+
+/* Add personal breathing space to each card */
+.team-card {
+  margin: 0 20px !important;
+}
+
+/* Reduce visual crowding from shadows */
+.team-media {
+  box-shadow: 0 10px 22px rgba(0,0,0,0.10) !important;
+}
+
+/* Mobile stays clean */
+@media (max-width: 992px) {
+  .leadership-section .container {
+    max-width: 100% !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr !important;
+    row-gap: 80px !important;
+  }
+
+  .team-card {
+    margin: 0 !important;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo" />
+      </div>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <!-- ===== TEAM BANNER ===== -->
+  <section class="team-banner">
+    <div class="team-banner-overlay"></div>
+    <div class="team-banner-content">
+      <h2>Boards of Advisors</h2>
+      <p>
+        “We are proud to introduce our Board of Directors, a distinguished group of leaders who guide our organization with strategic vision, integrity, and expertise.”<br />
+      </p>
+    </div>
+  </section>
+
+<!-- ===== LEADERSHIP SECTION ===== -->
+<section class="leadership-section">
+  <div class="container">
+
+    <div class="team-grid">
+
+<div class="team-card">
+
+  <div class="team-media">
+    <img src="Screenshot 2026-02-17 at 16.18.44.png"
+         alt="Arvind Sachdeva">
+
+    <!-- SUMMARY -->
+    <div class="summary-panel">
+      <h4>Arvind Sachdeva</h4>
+      <p>Senior leader with deep experience in the consumer sector, possessing a strong track record in shaping business strategy, scaling operations, and strengthening market leadership. Renowned for insightful decision-making, stakeholder engagement, and mentoring leadership teams to achieve sustainable and profitable growth.</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-info">
+    <h4>Arvind Sachdeva</h4>
+    <p>Consumer</p>
+  </div>
+
+</div>
+
+      <!-- CARD 2 -->
+<div class="team-card">
+
+  <div class="team-media">
+    <img src="Screenshot 2026-02-17 at 16.23.49.png"
+         alt="Divya Radhakrishnan">
+
+    <!-- SUMMARY -->
+    <div class="summary-panel">
+      <h4>Divya Radhakrishnan</h4>
+      <p>
+        Media professional with strong leadership across platforms, bringing extensive experience in content strategy, brand building, and audience engagement. Known for driving impactful narratives, managing cross-functional teams, and delivering consistent results across traditional and digital media ecosystems.
+      </p>
+
+      <div class="social-icons">
+        <a href="https://linkedin.com/in/team2" target="_blank">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:jane.smith@iraconsulting.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-info">
+    <h4>Divya Radhakrishnan</h4>
+    <p>Media</p>
+  </div>
+
+</div>
+
+      <!-- CARD 3 -->
+<div class="team-card">
+
+  <div class="team-media">
+    <img src="Screenshot 2026-02-17 at 16.26.27.png"
+         alt="Munindra Kumar Verma">
+
+    <!-- SUMMARY -->
+    <div class="summary-panel">
+      <h4>Munindra Kumar Verma</h4>
+      <p>
+        Veteran in banking and financial services leadership, with extensive experience across corporate banking, risk management, and financial strategy. Recognized for strong governance, strategic oversight, and guiding organizations through complex financial and regulatory environments.
+      </p>
+
+      <div class="social-icons">
+        <a href="https://linkedin.com/in/team3" target="_blank">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:arjun.mehta@iraconsulting.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-info">
+    <h4>Munindra Kumar Verma</h4>
+    <p>Financial Services</p>
+  </div>
+
+</div>
+
+      <!-- CARD 4 -->
+<div class="team-card">
+
+  <div class="team-media">
+    <img src="arvindsachdeva.png"
+         alt="Ashish Pareek">
+
+    <!-- SUMMARY -->
+    <div class="summary-panel">
+      <h4>Ashish Pareek</h4>
+      <p>
+        Technology and financial services professional with extensive experience in digital transformation, enterprise systems, and financial technology initiatives. Known for bridging technology and business strategy, driving operational efficiency, and enabling scalable, secure, and future-ready solutions.
+      </p>
+
+      <div class="social-icons">
+        <a href="https://linkedin.com/in/team4" target="_blank">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:rakesh.jain@iraconsulting.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-info">
+    <h4>Ashish Pareek</h4>
+    <p>Technology & Financial Services</p>
+  </div>
+
+</div>
+
+
+</section>
+
+
+
+  <!-- ===== NEWSLETTER SECTION ===== -->
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <h2>Subscribe to our Newsletter</h2>
+    <p>Stay updated with the latest news and insights from our team.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    
+</body>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll(".team-card");
+
+    cards.forEach(card => {
+      card.addEventListener("click", (e) => {
+        // Prevent closing when clicking inside summary
+        if (e.target.closest(".summary-panel")) return;
+
+        // Close others
+        cards.forEach(c => c.classList.remove("is-open"));
+
+        // Toggle current
+        card.classList.toggle("is-open");
+        e.stopPropagation();
+      });
+    });
+
+    // Tap outside to close
+    document.addEventListener("click", () => {
+      cards.forEach(c => c.classList.remove("is-open"));
+    });
+  });
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll(".team-card");
+
+    cards.forEach(card => {
+      const rect = card.getBoundingClientRect();
+      const viewportWidth = window.innerWidth;
+
+      // If card is near right edge, flip summary to left
+      if (rect.right > viewportWidth * 0.7) {
+        card.classList.add("align-left");
+      }
+    });
+  });
+</script>
+
+</html>

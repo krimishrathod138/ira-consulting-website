@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IRA Consulting & Advisors LLP - Newsletters</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <!-- Google font + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+
+.footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+
+  body {
+    font-family: "Inter", sans-serif;
+    background: #f2f4f7;
+    overflow-x: hidden;
+    margin: 0;
+  }
+
+  /* ---------- PAGE TITLE ---------- */
+  .news-title {
+    text-align: center;
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #0b3c74;
+    margin-top: 140px;
+    margin-bottom: 10px;
+  }
+
+  .news-title-line {
+    width: 80%;
+    max-width: 900px;
+    height: 4px;
+    background: #0b3c74;
+    margin: 0 auto 40px auto;
+    border-radius: 5px;
+  }
+
+  /* ---------- CONTAINER ---------- */
+  .news-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 160px auto 60px;
+  }
+
+  /* ---------- NEWS CARDS ---------- */
+  .news-card {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 30px;
+
+    /* UPDATED — left-right spacing */
+    padding: 40px 25px;
+
+    border-top: 4px solid #0b3c74;
+    align-items: center;
+    transition: all 0.3s ease;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .news-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.55);
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.10);
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+  }
+
+  .news-card h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: #0b3c74;
+  }
+
+  .news-card p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 20px;
+    max-width: 90%;
+  }
+
+  .meta {
+    font-size: 0.95rem;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #444;
+  }
+
+  .meta span {
+    margin-right: 18px;
+  }
+
+  .news-img {
+    width: 100%;
+    border-radius: 14px;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  @media(max-width: 900px) {
+    .news-card {
+      grid-template-columns: 1fr;
+    }
+    .news-img {
+      height: 260px;
+    }
+  }
+
+  /* ---------- FOOTER ---------- */
+
+  .footer {
+    background: #111;
+    color: #fff;
+    padding: 60px 0 30px;
+    margin-top: 60px;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 40px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-column h3 {
+    color: #d4a017;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 8px;
+    color: #ccc;
+    font-size: 0.97rem;
+  }
+
+  .footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-column ul li a:hover {
+    color: #b68c10;
+  }
+
+  .social-links a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 1.1rem;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 15px;
+    font-size: 0.9rem;
+    color: #bbb;
+  }
+
+  </style>
+</head>
+
+
+
+<body>
+
+<!-- =================== HEADER =================== -->
+<header class="header">
+  <div class="header-container">
+    <div class="logo-area">
+      <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo" onclick="location.href='index.html'">
+    </div>
+
+    <nav class="nav">
+      <ul class="menu">
+
+        <li class="dropdown">
+          <a href="#">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a href="our philosophy.html">Our Philosophy</a></li>
+            <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+            <li><a href="leadership team.html">Leadership Team</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">Services</a>
+          <ul class="dropdown-menu">
+            <a href="Overview.html">Investment Banking</a>
+            <a href="Corporate Advisory.html">Corporate Advisory</a>
+            <a href="IPO Advisory.html">IPO Advisory</a>
+            <a href="Debt Syndication.html">Debt Syndication</a>
+            <a href="Financial Advisory.html">Financial Advisory</a>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">Transaction</a>
+          <ul class="dropdown-menu">
+            <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">Resources</a>
+          <ul class="dropdown-menu">
+            <li><a href="Blogs.html">Blogs</a></li>
+            <li><a href="News letter.html">Newsletter</a></li>
+          </ul>
+        </li>
+
+        <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+
+      </ul>
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+
+
+
+<!-- =================== NEWSLETTER SECTION =================== -->
+<div class="news-container">
+<h1 class="news-title">Our Newsletters</h1>
+
+
+<!-- CARD 1 -->
+<div class="news-card" onclick="location.href='Newsletter1.html'">
+  <div>
+    <h2>Fintech: Finance Without Barriers</h2>
+    <p>This mirrors the without boundaries structure and communicates disruption + accessibility.</p>
+    <div class="meta">
+      <span style="color:#d22b2b;">Finance</span>
+      <span>• IRA Research Team</span>
+      <span><i class="fa-regular fa-calendar"></i> Jan 2025</span>
+    </div>
+  </div>
+  <img class="news-img" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80">
+</div>
+
+
+
+<!-- CARD 2 -->
+<div class="news-card" onclick="location.href='Newsletter2.html'">
+  <div>
+    <h2>Fintech: Reinventing the Future of Money</h2>
+    <p>Modern, visionary, and appealing to mid-investment audiences.</p>
+    <div class="meta">
+      <span style="color:#d22b2b;">Corporate</span>
+      <span>• IRA Research Team</span>
+      <span><i class="fa-regular fa-calendar"></i> Feb 2025</span>
+    </div>
+  </div>
+  <img class="news-img" src="https://images.unsplash.com/photo-1523958203904-cdcb402031fd?auto=format&fit=crop&w=800&q=80">
+</div>
+
+
+
+<!-- CARD 3 -->
+<div class="news-card" onclick="location.href='Newsletter3.html'">
+  <div>
+    <h2>Fintech: Empowering Transactions, Empowering Trust</h2>
+    <p>Focus on reliability and growth — crucial for investor confidence.</p>
+    <div class="meta">
+      <span style="color:#d22b2b;">Global</span>
+      <span>• IRA Research Team</span>
+      <span><i class="fa-regular fa-calendar"></i> Mar 2025</span>
+    </div>
+  </div>
+  <img class="news-img" src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?auto=format&fit=crop&w=800&q=80">
+</div>
+
+
+
+<!-- CARD 4 -->
+<div class="news-card" onclick="location.href='Newsletter4.html'">
+  <div>
+    <h2>Fintech: The Evolution of Digital Financial Ecosystems</h2>
+    <p>More academic/professional tone — similar to VC reports.</p>
+    <div class="meta">
+      <span style="color:#d22b2b;">Research</span>
+      <span>• IRA Research Team</span>
+      <span><i class="fa-regular fa-calendar"></i> Apr 2025</span>
+    </div>
+  </div>
+  <img class="news-img" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80">
+</div>
+
+
+
+<!-- CARD 5 — Innovation in Advisory -->
+<div class="news-card" onclick="location.href='Newsletter5.html'">
+  <div>
+    <h2>Fintech: Democratising Wealth & Access</h2>
+    <p>Speaks to accessibility + investment appeal.</p>
+    <div class="meta">
+      <span style="color:#d22b2b;">Advisory</span>
+      <span>• IRA Research Team</span>
+      <span><i class="fa-regular fa-calendar"></i> May 2025</span>
+    </div>
+  </div>
+  <img class="news-img" src="https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=800&q=80">
+</div>
+
+
+
+<!-- CARD 6 — Thought Leadership -->
+<div class="news-card" onclick="location.href='Newsletter6.html'">
+  <div>
+    <h2>Fintech: The New Rails of Digital Economy</h2>
+    <p>Insights and perspectives from IRA Consulting partners on business, strategy, and future market shifts.</p>
+    <div class="meta">
+      <span style="color:#d22b2b;">Leadership</span>
+      <span>• IRA Research Team</span>
+      <span><i class="fa-regular fa-calendar"></i> Jun 2025</span>
+    </div>
+  </div>
+  <img class="news-img" src="https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=800&q=80">
+</div>
+
+
+</div> <!-- END NEWS CONTAINER -->
+
+
+
+
+
+<!-- =================== FOOTER =================== -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>IRA Consulting</h3>
+      <ul>
+        <li><a href="Boards of Advisors.html">Our Organization</a></li>
+        <li><a href="For Investors.html">For Investors</a></li>
+        <li><a href="For Business Owners.html">For Business Owners</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="Overview.html">Investment Banking</a></li>
+        <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+        <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+        <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+        <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <ul>
+        <li>IRA Consulting & Advisors LLP</li>
+        <li>Email: deals@iraconsulting.in</li>
+        <li>Phone: +91 72957342</li>
+        <li>LLPIN: AAL-8364</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

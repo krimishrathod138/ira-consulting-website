@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Philosophy | IRA Consulting & Advisors LLP</title>
+
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+
+   /* ===== PHILOSOPHY FOOTER IMAGE ===== */
+.philosophy-footer-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+  background: #f7f8fa; /* Soft background tone like the rest of the section */
+}
+
+.philosophy-footer-image img {
+  width: 100%;
+  max-width: 1250px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+    /* Keep everything same, only modify the list to add stars */
+.philosophy-section {
+  padding: 100px 8%;
+  background: #f7f7f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.philosophy-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1200px;
+}
+
+.philosophy-image img {
+  width: 500px;
+  border-radius: 18px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+  transition: transform 0.4s ease;
+}
+
+.philosophy-image img:hover {
+  transform: scale(1.03);
+}
+
+.philosophy-content {
+  flex: 1;
+  color: #222;
+}
+
+.philosophy-content h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #0e4c92;
+  margin-bottom: 20px;
+}
+
+.philosophy-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.philosophy-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 24px;
+  background: #d4a017;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.philosophy-btn:hover {
+  background: #b68c10;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .philosophy-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .philosophy-image img {
+    width: 90%;
+  }
+}
+
+
+
+/* Horse Divider Below Content Box */
+.horse-divider {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 10px 0 40px 0; /* reduced space above */
+}
+
+.horse-divider img {
+  width: 100%;
+  max-width: 1200px;
+  opacity: 0.9;
+  object-fit: contain;
+}
+
+
+.horse-divider img {
+  filter: brightness(0.4); /* lower value = darker */
+}
+
+
+.horse-divider img {
+  filter: brightness(0.5) contrast(1.4);
+}
+
+
+
+/* WHY SECTION LAYOUT */
+.why-section {
+  background: #f7f8fa;
+  padding: 90px 8%;
+}
+
+.why-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* LEFT SIDE */
+.why-left h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #0e4c92;
+  margin-bottom: 15px;
+}
+
+.why-left p {
+  color: #555;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  max-width: 420px;
+}
+
+/* RIGHT SIDE CARDS GRID */
+.why-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* SMALL CARDS */
+.why-card {
+  background: #ffffff;
+  padding: 22px 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.why-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0e4c92;
+  margin-bottom: 6px;
+}
+
+.why-card p {
+  font-size: 0.98rem;
+  color: #555;
+  line-height: 1.55;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .why-container {
+    flex-direction: column;
+  }
+
+  .why-right {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.why-section {
+  background: #F6F2EB;   /* Same color as Nav Bharat content box */
+  padding: 90px 8%;
+}
+
+
+.why-card {
+  background: #ffffff;
+  padding: 22px 25px;
+  border-radius: 16px;
+
+  /* NEW – MAKES BOXES CLEARLY VISIBLE */
+  border: 1.5px solid #d9d5ce;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: 0.25s ease;
+}
+
+.why-card {
+  background: #ffffff;
+  padding: 22px 25px;
+  border-radius: 16px;
+
+  /* ADD THIS LINE */
+  border: 1.5px solid #d9d5ce;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: 0.25s ease;
+}
+
+
+.why-section {
+  background: #F6F2EB;
+  padding: 40px 8% 60px 8%; /* reduced top padding */
+}
+
+
+.why-card {
+  background: #ffffff;
+  padding: 22px 25px;
+  border-radius: 16px;
+  border: 1.5px solid #d9d5ce;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  position: relative;
+  overflow: visible;
+}
+
+
+.why-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 12px 12px 0px rgba(17, 34, 68, 0.5);
+}
+
+.footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+  <!-- ===== HEADER (Do Not Change) ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo" />
+      </div>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+   </ul>
+   </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="close-btn" id="closeMenu">&times;</div>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#achievements">Achievements</a></li>
+        <li><a href="index.html#latest-deals">Live Deals</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== CONTENT BOX (With Stars Added) ===== -->
+<section class="philosophy-section">
+  <div class="philosophy-container">
+    <!-- Left side: image -->
+    <div class="philosophy-image">
+      <img src="Philosophy’s photo.JPG" alt="IRA Consulting Philosophy Illustration" loading="lazy">
+    </div>
+
+    <!-- Right side: text -->
+    <div class="philosophy-content">
+      <h1>OUR PHILOSOPHY</h1>
+      <p>
+        At <strong>IRA Consulting & Advisors LLP</strong>, our philosophy is built on a foundation of 
+        <strong>integrity, innovation, and intelligent execution</strong>. We believe that the essence of 
+        sustainable success lies not only in achieving financial milestones but also in creating 
+        enduring value and building relationships founded on trust and transparency.
+      </p>
+
+      <p>
+        We combine <strong>strategic foresight</strong> with <strong>deep financial expertise</strong> to help 
+        clients navigate dynamic markets with confidence. Every recommendation we make is backed by 
+        comprehensive research, data-driven insights, and an unwavering commitment to ethical 
+        decision-making — ensuring that our clients receive advice that is both visionary and practical.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Horse Divider Image -->
+<div class="horse-divider">
+  <img src="IMG_5668-removebg-preview.PNG" alt="Horse Divider" loading="lazy">
+</div>
+
+<section class="why-section">
+  <div class="why-container">
+
+    <!-- Left Content -->
+    <div class="why-left">
+      <h2>Why IRA Consulting?</h2>
+      <p>
+        Built on conviction and guided by insight here’s why clients, founders,
+        and investors trust IRA Consulting & Advisors LLP.
+      </p>
+    </div>
+
+    <!-- Right Cards -->
+    <div class="why-right">
+
+      <div class="why-card">
+        <h4>⭐ Strategic Expertise</h4>
+        <p>Well-researched decisions backed by market intelligence.</p>
+      </div>
+
+      <div class="why-card">
+        <h4>⭐ Deep Market Insight</h4>
+        <p>In-depth analysis and on-ground understanding of business environments.</p>
+      </div>
+
+      <div class="why-card">
+        <h4>⭐ Consistent Performance</h4>
+        <p>Proven ability to deliver reliable outcomes across cycles.</p>
+      </div>
+
+      <div class="why-card">
+        <h4>⭐ Strong Client Alignment</h4>
+        <p>Transparent governance and long-term commitment to client success.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+
+  <!-- Swipe Script -->
+  <script>
+    (function(){
+      let startX = 0;
+      document.addEventListener('touchstart', function(e){
+        startX = e.touches[0].clientX;
+      }, {passive:true});
+
+      document.addEventListener('touchend', function(e){
+        const endX = e.changedTouches[0].clientX;
+        const diff = endX - startX;
+        if (Math.abs(diff) > 80) {
+          document.getElementById('philosophyBox').style.animation = (diff > 0) ? 'slideRight .45s ease forwards' : 'slideLeft .45s ease forwards';
+          setTimeout(function(){ window.location.href = 'index.html'; }, 350);
+        }
+      }, {passive:true});
+    })();
+  </script>
+  </section> <!-- ✅ Closes your philosophy-section properly -->
+
+
+
+
+  
+
+
+<!-- ===== NEWSLETTER SECTION ===== -->
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <h2>Subscribe to our Newsletter</h2>
+    <p>Stay updated with the latest news and insights from our team.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+
+  
+
+  <!-- Swipe Script -->
+  <script>
+    (function(){
+      let startX = 0;
+      document.addEventListener('touchstart', function(e){
+        startX = e.touches[0].clientX;
+      }, {passive:true});
+
+      document.addEventListener('touchend', function(e){
+        const endX = e.changedTouches[0].clientX;
+        const diff = endX - startX;
+        if (Math.abs(diff) > 80) {
+          document.getElementById('philosophyBox').style.animation = (diff > 0)
+            ? 'slideRight .45s ease forwards'
+            : 'slideLeft .45s ease forwards';
+          setTimeout(function(){ window.location.href = 'index.html'; }, 350);
+        }
+      }, {passive:true});
+    })();
+  </script>
+
+  
+
+</body>
+</html>

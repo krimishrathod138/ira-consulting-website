@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deal Announcements | IRA Consulting & Advisors LLP</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script defer src="script.js"></script>
+
+  <style>
+    .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+    .footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: radial-gradient(circle at 25% 20%, rgba(212,160,23,0.25), transparent 70%),
+                  radial-gradient(circle at 75% 80%, rgba(14,76,146,0.25), transparent 70%),
+                  linear-gradient(120deg, #faf7e8, #ffffff);
+      overflow-x: hidden;
+    }
+
+    /* ===== Deal Section ===== */
+    .deal-section {
+      padding-top: 160px;
+      padding-bottom: 60px;
+      text-align: center;
+    }
+
+    .deal-section h2 {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: #1e1e1e;
+      margin-bottom: 40px;
+    }
+
+    .deals-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .deal-card {
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      border: 1px solid rgba(212, 160, 23, 0.4);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      width: 320px;
+      transition: all 0.3s ease;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+    }
+
+    .deal-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .deal-media img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .deal-body {
+      padding: 20px;
+    }
+
+    .deal-body h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #1e1e1e;
+      margin-bottom: 8px;
+    }
+
+    .deal-body p {
+      font-size: 1rem;
+      color: #3c3c3c;
+      line-height: 1.5;
+    }
+
+    .deal-footer {
+      display: block;
+      margin-top: 10px;
+      color: #b68c10;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .deal-section {
+        padding-top: 130px;
+      }
+    }
+
+    /* ===== FOOTER STYLE (Same as Track Record Page) ===== */
+    .footer {
+      background: #111;
+      color: #fff;
+      padding: 60px 0 30px;
+      font-family: 'Inter', sans-serif;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 40px;
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-column h3 {
+      color: #d4a017;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+      color: #ccc;
+      font-size: 0.97rem;
+    }
+
+    .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-column ul li a:hover {
+      color: #b68c10;
+    }
+
+    .social-links a {
+      color: #fff;
+      margin-right: 15px;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: #b68c10;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      margin-top: 45px;
+      padding-top: 15px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    .footer-bottom .footer-links {
+      margin-bottom: 8px;
+    }
+
+    .footer-bottom .footer-links a {
+      color: #b68c10;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-bottom .footer-links a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo" onclick="location.href='index.html'" />
+      </div>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="close-btn" id="closeMenu">&times;</div>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#achievements">Achievements</a></li>
+        <li><a href="index.html#latest-deals">Live Deals</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== DEAL ANNOUNCEMENTS SECTION ===== -->
+  <section class="deal-section">
+    <h2>Deal Announcements</h2>
+    <div class="deals-grid">
+      <div class="deal-card">
+        <div class="deal-media"><img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=900&q=80"></div>
+        <div class="deal-body">
+          <h3>ABC Industries Ltd</h3>
+          <p>Advised on ₹500 Cr QIP offering to institutional investors.</p>
+          <span class="deal-footer">Sole Lead Advisor</span>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-media"><img src="https://images.unsplash.com/photo-1523958203904-cdcb402031fd?auto=format&fit=crop&w=800&q=80"></div>
+        <div class="deal-body">
+          <h3>XYZ Holdings Pvt Ltd</h3>
+          <p>Exclusive advisor for ₹300 Cr private equity placement.</p>
+          <span class="deal-footer">Exclusive Advisor</span>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-media"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80"></div>
+        <div class="deal-body">
+          <h3>Global Infra Projects</h3>
+          <p>Structured ₹250 Cr debt financing for expansion projects.</p>
+          <span class="deal-footer">Sole Arranger</span>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-media"><img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=800&q=80"></div>
+        <div class="deal-body">
+          <h3>Sunrise Capital Partners</h3>
+          <p>Advised on ₹200 Cr fundraise via structured bonds.</p>
+          <span class="deal-footer">Exclusive Advisor</span>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-media"><img src="Toffecofee.png"></div>
+        <div class="deal-body">
+          <h3>Toffee Coffee Roasters</h3>
+          <p>Arranged ₹350 Cr green project financing for solar initiatives.</p>
+          <span class="deal-footer">Advisor to Transaction</span>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-media"><img src="quid cash.jpg"></div>
+        <div class="deal-body">
+          <h3>Quid Cash</h3>
+          <p>B2B Supply chain fintech company - Raised ₹150 cr in a mix of debt & equity from a leading family office based out of mumbai.</p>
+          <span class="deal-footer">Lead Investment Banker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== NEWSLETTER SECTION ===== -->
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <h2>Subscribe to our Newsletter</h2>
+    <p>Stay updated with the latest news and insights from our team.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+
+  
+</body>
+</html>

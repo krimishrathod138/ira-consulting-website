@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Insights | IRA Consulting & Advisors LLP</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+
+            .all-blog-readmore {
+  margin-top: 8px;
+  color: #b68c10;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: radial-gradient(circle at 25% 20%, rgba(212,160,23,0.25), transparent 70%),
+                  radial-gradient(circle at 75% 80%, rgba(14,76,146,0.25), transparent 70%),
+                  linear-gradient(120deg, #faf7e8, #ffffff);
+      overflow-x: hidden;
+    }
+
+    /* Blog detail layout (like screenshot) */
+    .blog-wrapper {
+      max-width: 1100px;
+      margin: 140px auto 80px;
+      padding: 0 20px 40px;
+    }
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;      /* Increased size */
+  font-weight: 600;       /* Slightly bold for visibility */
+  color: #333;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.blog-date {
+  font-size: 1.25rem;     /* Increased size */
+  color: #444;            /* Slightly darker for clarity */
+  margin-bottom: 18px;
+  font-weight: 600;       /* Makes date stand out */
+}
+
+    .blog-title {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: #4b5fe5;
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+
+    .blog-intro {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .blog-content h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #3150c4;
+      margin: 24px 0 10px;
+    }
+
+    .blog-content h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #333;
+      margin: 18px 0 8px;
+    }
+
+    .blog-content p,
+    .blog-content li {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .blog-content ul {
+      padding-left: 20px;
+      margin: 10px 0 20px;
+    }
+
+    /* All blog posts section at bottom */
+    .all-blogs-section {
+      margin-top: 60px;
+    }
+
+    .all-blogs-section h2 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      color: #1e1e1e;
+    }
+
+    .all-blogs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .all-blog-card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 18px;
+      border: 1px solid rgba(212, 160, 23, 0.35);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .all-blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 30px rgba(0,0,0,0.12);
+    }
+
+    .all-blog-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .all-blog-body {
+      padding: 16px 18px 18px;
+    }
+
+    .all-blog-category {
+      font-size: 0.85rem;
+      color: #4b5fe5;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .all-blog-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .all-blog-snippet {
+      font-size: 0.92rem;
+      color: #555;
+    }
+
+    /* FOOTER (copied from Blogs page) */
+    .footer {
+      background: #111;
+      color: #fff;
+      padding: 60px 0 30px;
+      font-family: 'Inter', sans-serif;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 40px;
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-column h3 {
+      color: #d4a017;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+      color: #ccc;
+      font-size: 0.97rem;
+    }
+
+    .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-column ul li a:hover {
+      color: #b68c10;
+    }
+
+    .social-links a {
+      color: #fff;
+      margin-right: 15px;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: #b68c10;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      margin-top: 45px;
+      padding-top: 15px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    .footer-bottom .footer-links {
+      margin-bottom: 8px;
+    }
+
+    .footer-bottom .footer-links a {
+      color: #b68c10;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-bottom .footer-links a:hover {
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .blog-wrapper {
+        margin-top: 120px;
+      }
+
+      .blog-title {
+        font-size: 2rem;
+      }
+    }
+
+    .deal-footer {
+  text-decoration: none;
+  color: #b68c10;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.deal-footer:hover {
+  text-decoration: none;
+  color: #8c6a0a;
+}
+
+.footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+
+  </style>
+</head>
+<body>
+  <!-- ===== Header (same as Blogs page) ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo" onclick="location.href='index.html'" />
+      </div>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="close-btn" id="closeMenu">&times;</div>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#achievements">Achievements</a></li>
+        <li><a href="index.html#latest-deals">Live Deals</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- BLOG CONTENT -->
+  <main class="blog-wrapper">
+    <a href="Blogs.html" class="back-link"><span>&lt;</span> Back</a>
+    <div class="blog-date">Sunday, 1 Jan 2023</div>
+
+    <div>
+         <center> <h1 class="blog-title">Dot & key </h1></center>
+    </div>
+
+
+    <div class="blog-content">
+
+      <!-- UPDATED: REDUCED IMAGE WIDTH -->
+      <img src="Dot&key.png"
+           alt="Angel Network BizDateUp"
+           style="width:65%; display:block; margin:25px auto; border-radius:12px;">
+
+    <h1 class="blog-title">Dot & Key brings science, purity, and simplicity together for healthier skin.</h1>
+    <p class="blog-intro">
+    <p style="font-size: 1.15rem; line-height: 2rem; color:#333; text-align: justify;">
+ <strong>Designed for modern skincare needs, Dot & Key delivers clean, science-backed formulations, helping consumers achieve healthier skin, maintain simple routines,and experience effective results without compromise</strong>.</p>
+
+<h2 style="font-size:2.3rem; font-weight:800; color:#3150c4; margin-top:35px; margin-bottom:4px;">
+Redefining Modern Skincare with Science & Simplicity
+</h2>
+
+<!-- FLEX SECTION: PARA + IMAGE -->
+<div style="display:flex; align-items:flex-start; gap:30px; margin:12px 0; flex-wrap:wrap;">
+
+  <!-- LEFT SIDE PARAGRAPH -->
+  <div style="flex:1; min-width:320px;">
+      <p style="font-size:1.15rem; line-height:2rem; color:#333; margin-bottom:10px; text-align:justify;">
+        <strong style="font-weight:700;">Dot & Key has emerged as a leading force in India’s modern skincare movement, empowering consumers with clean, science-backed formulations that simplify routines while delivering visible results. 
+            By blending dermatologically tested ingredients with gentle botanicals, the brand helps individuals understand their skin better, address concerns more effectively, and build healthier habits with greater confidence. Its products 
+            are designed to nourish, repair, and protect the skin without overwhelming it, allowing users to experience meaningful transformation through uncomplicated, purposeful care. This approach strengthens consumer trust, enhances skincare 
+            consistency, and creates a long-term advantage in an evolving beauty landscape. By offering targeted solutions, transparent ingredient lists, and proven efficacy, Dot & Key ensures that customers stay aligned with modern wellness needs
+            and achieve balanced, radiant skin. Its commitment to innovation, purity, and honesty has made it one of the most respected names in India’s clean beauty ecosystem. Dot & Key continues to focus on safety and reliability, ensuring that every
+            formulation remains effective, gentle, and suitable for daily use across diverse skin types.
+
+      </p>
+  </div>
+
+  <!-- RIGHT SIDE IMAGE -->
+<img src="Dot&key1.jpg"
+     style="
+       width: 500px;
+       height: auto;
+       border-radius: 16px;
+       object-fit: cover;
+       display: block;
+       margin-left: auto;
+       box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+     ">
+  </div>
+
+</div>
+
+<!-- SECOND PARAGRAPH BELOW -->
+<p style="font-size:1.15rem; line-height:2rem; color:#333; margin-bottom:22px; text-align:justify;">
+Through continuous research collaborations with dermatologists, ingredient scientists, and global formulation experts, Dot & Key creates skincare solutions that are both highly effective and exceptionally safe. Its serums, moisturizers, and targeted treatments
+ are developed using stable actives, clean preservatives, and gentle delivery systems that help individuals make informed choices and maintain healthy skin over time. This commitment to quality, combined with ongoing innovation, strengthens consumer trust and 
+ elevates the overall clean beauty landscape. By delivering consistent results, transparent formulations, and real value, Dot & Key ensures that users remain confident, satisfied, and empowered in their skincare journey, embracing products that support long-term 
+ skin wellness in a rapidly evolving self-care economy.</p>
+
+
+<h2 style="font-size:2.3rem; font-weight:800; color:#3150c4; margin-top:40px; margin-bottom:4px;">
+ Innovative Beauty Solutions Crafted for Today’s Conscious Consumers
+</h2>
+
+<!-- FLEX SECTION: IMAGE LEFT + PARAGRAPH RIGHT -->
+<div style="display:flex; align-items:flex-start; gap:30px; margin:12px 0; flex-wrap:wrap;">
+
+  <!-- LEFT SIDE IMAGE -->
+  <div style="flex:1; min-width:280px;">
+      <img src="Dot&key2.JPG"
+           style="
+             width: 500px;
+             height: auto;
+             border-radius: 16px;
+             object-fit: cover;
+             display: block;
+             margin-right: auto;
+             box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+           ">
+  </div>
+
+  <!-- RIGHT SIDE PARAGRAPH -->
+  <div style="flex:1; min-width:320px;">
+      <p style="font-size:1.15rem; line-height:2rem; color:#333; margin-bottom:10px; text-align:justify;">
+        <strong style="font-weight:700;">
+        Pine Labs continues to push the boundaries of fintech innovation by 
+        developing technology that brings precision, convenience, and intelligence 
+        to everyday transactions. Through a combination of strategic partnerships, 
+        advanced payment infrastructure, and merchant-centric design, the company 
+        helps businesses navigate digital transformation with confidence.
+        </strong>
+        Its cloud-based platforms, BNPL offerings, and integrated software solutions 
+        allow enterprises to make smarter financial decisions, enhance customer 
+        engagement, and stay ahead of market shifts. This innovation-driven mindset 
+        also strengthens trust and credibility, empowering small businesses, large 
+        retailers, and financial institutions with the tools needed to operate in a 
+        fast-changing economic environment. By simplifying complex financial processes 
+        and delivering clear, data-driven insights, Pine Labs supports long-term growth, 
+        fosters digital readiness, and continues to redefine the future of payments 
+        across India and Southeast Asia.
+      </p>
+  </div>
+
+</div>
+
+<!-- PARAGRAPH BELOW -->
+<p style="font-size:1.15rem; line-height:2rem; color:#333; text-align:justify;">
+By offering gentle formulations, responsibly sourced ingredients, and clinically supported
+results, Dot & Key helps consumers build skincare routines that are both effective and aligned
+with their wellness values. This approach empowers individuals to choose products that support
+long-term skin health, enhance daily self-care habits, and promote a more mindful beauty experience.
+With continuous innovation and consumer-first design, Dot & Key enables users to adapt to evolving skincare
+needs, achieve better results, and maintain confidence in the products they use. By combining clean ingredients,
+thoughtful packaging, and transparent communication, the brand fosters strong customer loyalty and long-lasting trust.
+Its commitment to conscious beauty ensures that modern consumers feel supported, informed, and ready to embrace a skincare 
+journey centered around clarity, safety, and sustainable growth.
+
+</p>
+    </div>
+
+    <!-- All blog posts preview -->
+    <section class="all-blogs-section">
+
+      <h2>All blog posts</h2>
+      <div class="all-blogs-grid">
+
+      <!-- CARD 1 -->
+      <div class="deal-card">
+        <div class="deal-media">
+          <img src="Pine labs.JPG" alt="Pine labs">
+        </div>
+        <div class="deal-body">
+        <div class="all-blog-category">Pine Labs makes Market Debut</div>
+          <h3>Pine labs</h3>
+          <p>Pine Labs, one of India’s leading fintech and merchant payment companies, was founded by Lokvir Kapoor and is now mainly owned by its largest investor</p>
+          <a class="deal-footer" href="blog1.html">Read More →</a>
+        </div>
+      </div>
+
+
+      <!-- CARD 3 -->
+      <div class="deal-card">
+        <div class="deal-media">
+          <img src="Proteinbarimg.png" alt="India’s Protein Bar Market">
+        </div>
+        <div class="deal-body">
+        <div class="all-blog-category">India’s Protein Bar Market Reaches New Heights</div>
+          <h3>India’s Protein Bar Market</h3>
+          <p>Explore how rising health awareness and evolving lifestyle choices are driving strong demand in India’s protein bar market.</p>
+          <a class="deal-footer" href="blog3.html">Read More →</a>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="deal-card">
+        <div class="deal-media">
+          <img src="Ugaoo.jpg" alt="Ugaoo">
+        </div>
+        <div class="deal-body">
+        <div class="all-blog-category">Ugaoo Powers India’s Urban Gardening Movement</div>
+          <h3>Ugaoo</h3>
+          <p>Ugaoo makes urban gardening simpler, smarter, and more future-focused.</p>
+          <a class="deal-footer" href="blog4.html">Read More →</a>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="deal-card">
+        <div class="deal-media">
+          <img src="Virat Kohli .JPG" alt="Virat Kohli">
+        </div>
+        <div class="deal-body">
+        <div class="all-blog-category">Virat Kohli Builds Strong Portfolio</div>
+          <h3>Virat Kohli</h3>
+          <p>How Virat Kohli leverages market awareness, business insight, </p>
+          <a class="deal-footer" href="blog5.html">Read More →</a>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="deal-card">
+        <div class="deal-media">
+          <img src="Modi.JPG" alt="Modi Government's Key Startup Initiatves">
+        </div>
+        <div class="deal-body">
+          <h3>Modi Government's Key Startup Initiatves</h3>
+          <p>Key startup initiatives by the Modi government are driving innovation, boosting entrepreneurship, and strengthening India’s digital growth ecosystem.</p>
+          <a class="deal-footer" href="blog6.html">Read More →</a>
+        </div>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same as Blogs page) ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>IRA Consulting</h3>
+        <ul>
+          <li><a href="Boards of Advisors.html">Our Organization</a></li>
+          <li><a href="For Investors.html">For Investors</a></li>
+          <li><a href="For Business Owners.html">For Business Owners</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="Overview.html">Investment Banking</a></li>
+          <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+          <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+          <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+          <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Get in Touch</h3>
+        <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="Privacy Policy.html">Privacy Policy</a> |
+        <a href="Disclaimer.html">Disclaimer</a> |
+        <a href="Terms of Use.html">Terms of Use</a> |
+        <a href="Feedback.html">Feedback</a>
+      </div>
+      <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

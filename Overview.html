@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investment Banking Overview</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script defer src="script.js"></script>
+
+<style>
+
+  .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+/* ===== FIX VALUATION ALIGNMENT EXACTLY LIKE SAMPLE ===== */
+#valuation .valuation-inner {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 0 24px !important;
+
+  text-align: left !important;   /* FIX */
+}
+
+.valuation-title {
+  text-align: left !important;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-top: 20px;
+}
+
+
+#valuation .valuation-lines {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin: 40px 0 30px;
+}
+
+#valuation .valuation-lines .val-line {
+  height: 2px;
+  background: #333;
+}
+
+#valuation .valuation-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+#valuation .valuation-boxes h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+
+/* Alignment containers */
+.header-container, .footer-container, .ib-content {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+
+/* BANNER */
+.team-banner{
+  position:relative; height:360px;
+  background:url('IMG_5628.JPG') center/cover no-repeat;
+  display:flex; justify-content:center; align-items:center;
+  text-align:center; color:#fff;
+}
+.team-banner-overlay{ position:absolute; inset:0; background:rgba(0,0,0,0.55); }
+.team-banner-content{ position:relative; z-index:2; max-width:760px; padding:0 12px; }
+.team-banner-content h2{ font-size:2.4rem; margin:0; font-weight:800; }
+.team-banner-content p{ margin-top:10px; color:#eee; }
+.start-btn{
+  margin-top:14px; padding:10px 22px; border:2px solid #fff;
+  color:#fff; text-decoration:none; border-radius:6px; font-weight:600;
+}
+
+/* TABS */
+.ib-buttons-section{ display:flex; justify-content:center; margin-top:20px; }
+.ib-buttons-container{
+  max-width:var(--content-max); width:100%;
+  display:flex; gap:36px; padding:0 24px;
+}
+.ib-btn{
+  cursor:pointer; padding-bottom:6px;
+  border-bottom:2px solid transparent;
+  font-weight:600; text-decoration:none; color:#222;
+}
+.ib-btn.active{ color:var(--blue); border-color:var(--blue); }
+
+/* TAB CONTENT */
+.tab-content{ display:none; }
+.tab-content.active{ display:block; }
+.ib-content{ margin:30px auto; }
+
+/* ACCORDION */
+.accordion-item{
+  border:1px solid #ddd; border-radius:8px; margin-top:12px;
+  background:#fff; overflow:hidden;
+}
+.accordion-header{
+  padding:16px; display:flex; justify-content:space-between;
+  cursor:pointer;
+}
+.acc-left{ display:flex; gap:12px; align-items:center; }
+.acc-number{ font-weight:800; color:#b85b8c; }
+.acc-title{ font-weight:700; }
+.accordion-arrow{ transition:0.3s; }
+.accordion-item.open .accordion-arrow{ transform:rotate(180deg); }
+.accordion-body{
+  max-height:0; overflow:hidden;
+  transition:max-height .35s ease;
+  padding:0 16px;
+}
+.accordion-item.open .accordion-body{
+  padding:16px;
+}
+
+/* OVERVIEW CARD */
+.page-content{ display:flex; justify-content:center; padding:40px 0; }
+.wrapper{ width:92%; max-width:980px; }
+.card{
+  padding:32px; border-radius:16px; background:#fff;
+  box-shadow:0 12px 30px rgba(0,0,0,0.06);
+}
+.title{
+  text-align:center; font-size:2.1rem; font-weight:800;
+}
+.title::after{
+  content:""; width:70px; height:4px; margin:10px auto 0;
+  background:var(--gold); display:block; border-radius:4px;
+}
+
+
+
+
+
+/* ===== FOOTER (ADJUSTED TO MATCH BLOGS) ===== */
+
+/* Force footer to full width and use blog-like layout */
+.ib-content + .footer,
+.footer {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Blog-style footer layout */
+.footer {
+  background: #111;                /* same dark background as blog */
+  color: #fff;
+  padding: 60px 0 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.footer-column h3 {
+  color: #d4a017;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  color: #ccc;
+  font-size: 0.97rem;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #b68c10;
+}
+
+.social-links a {
+  color: #fff;
+  margin-right: 15px;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #b68c10;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 45px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+/* small responsive adjustments */
+@media (max-width: 768px) {
+  .footer-container { gap: 24px; width: 94%; }
+  .footer { padding: 40px 0 20px; }
+}
+
+
+/* Private Equity — 4 images in one horizontal line */
+.private-grid-4 {
+  margin: 35px 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.pe-box {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  transition: 0.3s ease;
+}
+
+.pe-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 34px rgba(0,0,0,0.18);
+}
+
+.pe-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+
+.back-btn {
+  display:inline-block; 
+  margin-top:25px; 
+  padding:10px 22px; 
+  border:1.5px solid #000; 
+  border-radius:25px;
+  text-decoration:none;
+  color:#000;
+  font-weight:600;
+}
+.back-btn:hover {
+  background:#000;
+  color:#fff;
+  transition:0.3s;
+}
+
+.select-key-sectors {
+  margin: 25px 0 35px;
+  padding: 18px 22px;
+  background: #f8f8f8;
+  border-left: 4px solid #b85b8c;
+  border-radius: 8px;
+}
+
+.select-key-sectors span {
+  font-weight: 700;
+  color: #000;
+  font-size: 1.05rem;
+}
+
+.select-key-sectors ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.select-key-sectors ul li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.key-sectors-banner {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #000;
+  text-align: left;
+  margin: 40px 0 10px;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+}
+
+/* Wrapper ensures image stays inside view ALWAYS */
+.key-sectors-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;   /* Prevents overflow */
+  box-sizing: border-box;
+}
+
+/* Image stays centered and responsive */
+.key-sectors-image {
+  width: 100%;
+  max-width: 1550px;   /* Perfect size like Pantomath */
+  display: block;
+  border-radius: 12px;
+}
+
+
+.agnostic-text {
+  font-weight: 900;
+  font-size: 1.55rem;
+  margin-left: 10px;
+  color: #000;
+  letter-spacing: 0.5px;
+}
+
+
+.sector-focus-title {
+  margin-top: 35px;
+  font-size: 1.45rem;
+  font-weight: 700;
+  text-align: center;   /* or center if you want */
+  color: #000;
+}
+
+.sector-focus-title .agnostic-word {
+  font-weight: 900;
+  font-size: 1.55rem;
+  margin-left: 6px;
+}
+
+
+.professional-ethics-banner {
+  width: 100%;
+  padding: 22px 20px;
+
+  background: #e5f1ff;
+  border-radius: 12px;
+
+  margin: 20px 0 40px;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #0d1b2a;
+
+  box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+
+.agnostic-banner {
+  width: 100%;
+  padding: 18px 20px;
+  background: #ffffff;
+  border-radius: 12px;
+
+  margin: 20px 0;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #000;
+
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+}
+
+
+.footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-container">
+
+    <div class="logo-area">
+      <a href="index.html">
+        <img src="Logo.jpg" class="header-logo">
+      </a>
+    </div>
+
+
+      <nav class="nav">
+        <ul class="menu">
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+        </ul>
+      </nav>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="close-btn" onclick="toggleMenu()">×</div>
+    <ul>
+      <li><a href="About us.html">About Us</a></li>
+      <li><a href="Overview.html">Investment Banking</a></li>
+      <li><a href="Transaction.html">Transaction</a></li>
+      <li><a href="Resources.html">Resources</a></li>
+      <li><a href="Pitch to us.html" class="contact-pill">Pitch to Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<script>
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('active');
+}
+</script>
+
+<!-- BANNER -->
+<section class="team-banner">
+  <div class="team-banner-overlay"></div>
+  <div class="team-banner-content">
+    <h2>Investment Banking Services</h2>
+    <!-- UPDATED: removed "capital market" -->
+    <p>We are a full-fledged investment bank providing M&A services.</p>
+    <a href="Pitch to us.html" class="start-btn">START A CONVERSATION</a>
+  </div>
+</section>
+
+<!-- TABS -->
+<section class="ib-buttons-section">
+  <div class="ib-buttons-container">
+    <!-- DEFAULT ACTIVE TAB BUTTON -->
+    <a class="ib-btn active" data-tab="private">Private Equity Solutions</a>
+    <a class="ib-btn" data-tab="merger">Merger & Acquisition</a>
+    <a class="ib-btn" data-tab="valuation">Valuation</a>
+  </div>
+</section>
+
+<!-- TAB CONTENT -->
+<div class="ib-content">
+
+  <!-- ========================================================= -->
+  <!-- 1) PRIVATE EQUITY TAB (DEFAULT ACTIVE) -->
+  <!-- ========================================================= -->
+  <div class="tab-content active" id="private">
+    <h2>Private Equity Solutions</h2>
+    <p>
+      We seek to bridge the gap between your business and growth capital, 
+      to increase liquidity, finance value accretive capital expenditure. 
+      We source private capital from family offices, sovereign wealth funds, 
+      private equity firms and institutional investors.
+    </p>
+
+    <!-- 4 Horizontal Images -->
+    <div class="private-grid-4">
+        <div class="pe-box"><img src="1.PNG" alt="" loading="lazy"></div>
+        <div class="pe-box"><img src="2.PNG" alt="" loading="lazy"></div>
+        <div class="pe-box"><img src="3.PNG" alt="" loading="lazy"></div>
+        <div class="pe-box"><img src="4.PNG" alt="" loading="lazy"></div>
+    </div>
+         <!-- SELECT KEY SECTORS -->
+<div class="key-sectors-banner">
+  Sectors Focus
+</div>
+
+<div class="agnostic-banner">
+  AGNOSTIC
+</div>
+
+
+<div class="professional-ethics-banner">
+  We don’t deal with companies whose business model involves cruelty / animal killing
+</div>
+
+
+    <!-- Back Button -->
+    <a href="#" class="back-btn">BACK TO TABS</a>
+  </div>
+
+
+
+
+
+
+
+
+  <!-- ========================================================= -->
+  <!-- 3) MERGER & ACQUISITION TAB (FULL CONTENT KEPT) -->
+  <!-- ========================================================= -->
+  <div class="tab-content" id="merger">
+    <h2>Merger & Acquisition</h2>
+    <p>
+      We act as trusted advisors offering buy-side, sell-side, due diligence, 
+      valuation and integration solutions.
+    </p>
+
+    <div class="accordion">
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <div class="acc-left">
+            <div class="acc-number">01</div>
+            <div class="acc-title">BUY SIDE / ACQUISITIONS</div>
+          </div>
+          <div class="accordion-arrow">⌄</div>
+        </div>
+        <div class="accordion-body"><p>We help companies acquire targets aligned with corporate strategy by identifying suitable opportunities, conducting detailed financial and commercial assessments, and supporting negotiations to maximize value creation and seamless integration.</p></div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <div class="acc-left">
+            <div class="acc-number">02</div>
+            <div class="acc-title">SELL SIDE / DIVESTITURES</div>
+          </div>
+          <div class="accordion-arrow">⌄</div>
+        </div>
+        <div class="accordion-body"><p>We provide valuation, negotiation and execution support for divestitures, including asset appraisal, buyer identification, commercial and financial due diligence, deal structuring, and comprehensive transaction management to achieve optimal value realization and seamless closing.</p></div>
+      </div>
+
+    </div>
+          <!-- SELECT KEY SECTORS -->
+<div class="key-sectors-banner">
+  Sectors Focus
+</div>
+
+<div class="agnostic-banner">
+  AGNOSTIC
+</div>
+
+
+<div class="professional-ethics-banner">
+  We don’t deal with companies whose business model involves cruelty / animal killing
+</div>
+
+    <!-- Back Button -->
+    <a href="#" class="back-btn">BACK TO TABS</a>
+  </div>
+
+
+
+
+  <!-- ========================================================= -->
+  <!-- 4) VALUATION TAB (FULL CONTENT KEPT) -->
+  <!-- ========================================================= -->
+  <div class="tab-content" id="valuation">
+    <div class="valuation-inner">
+
+      <h2 class="valuation-title">Valuation</h2>
+      <p class="valuation-desc">
+        IRA CONSULTING Valuation Division is one of the leading valuation and financial advisory 
+        services groups. Our valuation team has deep industry expertise.
+      </p>
+
+      <p class="valuation-desc">
+        We offer valuation services required under tax laws, companies law, FEMA, SEBI regulations 
+        and event-based valuation needs.
+      </p>
+
+      <div class="valuation-lines">
+        <div class="val-line"></div>
+        <div class="val-line"></div>
+        <div class="val-line"></div>
+      </div>
+
+      <div class="valuation-boxes">
+
+        <div class="val-box">
+          <h3>Valuations for Tax & Reporting</h3>
+          <ul>
+            <li>Employee Stock Options</li>
+            <li>Cross Border Transactions</li>
+            <li>Transfer Pricing</li>
+          </ul>
+        </div>
+
+        <div class="val-box">
+          <h3>Transaction Valuations</h3>
+          <ul>
+            <li>Fairness Opinion</li>
+            <li>M&A, Corporate Restructuring</li>
+            <li>Equity & Fund Raising</li>
+          </ul>
+        </div>
+
+        <div class="val-box">
+          <h3>Intangible Valuations</h3>
+          <ul>
+            <li>Brand Valuation</li>
+            <li>Intangible Assets</li>
+            <li>Portfolio Valuations</li>
+          </ul>
+        </div>
+
+      </div>
+            <!-- SELECT KEY SECTORS -->
+<div class="key-sectors-banner">
+  Sectors Focus
+</div>
+
+<div class="agnostic-banner">
+  AGNOSTIC
+</div>
+
+
+<div class="professional-ethics-banner">
+  We don’t deal with companies whose business model involves cruelty / animal killing
+</div>
+
+
+
+      <!-- Back Button -->
+      <a href="#" class="back-btn">BACK TO TABS</a>
+
+    </div>
+  </div>
+
+</div>
+
+
+
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+<script>
+/* Tabs */
+document.querySelectorAll('.ib-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.ib-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    let tab=btn.getAttribute('data-tab');
+    document.querySelectorAll('.tab-content').forEach(tc=>tc.classList.remove('active'));
+    document.getElementById(tab).classList.add('active');
+  });
+});
+
+/* Accordion */
+document.querySelectorAll('.accordion-item').forEach(item=>{
+  const head=item.querySelector('.accordion-header');
+  const body=item.querySelector('.accordion-body');
+  head.addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.accordion-item').forEach(i=>{
+      i.classList.remove('open');
+      i.querySelector('.accordion-body').style.maxHeight=null;
+    });
+    if(!open){
+      item.classList.add('open');
+      body.style.maxHeight=body.scrollHeight+'px';
+    }
+  });
+});
+
+/* Footer Year */
+document.getElementById("year").innerText=new Date().getFullYear();
+</script>
+
+
+
+</body>
+</html>

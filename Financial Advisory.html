@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investment Banking Corporate Advisory</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script defer src="script.js"></script>
+
+<style>
+
+    .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+/* Alignment containers */
+.header-container, .footer-container, .ib-content {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* BANNER */
+.team-banner{
+  position:relative; height:360px;
+  background:url('Corporate Advisory.JPG') center/cover no-repeat;
+  display:flex; justify-content:center; align-items:center;
+  text-align:center; color:#fff;
+}
+.team-banner-overlay{ position:absolute; inset:0; background:rgba(0,0,0,0.55); }
+.team-banner-content{ position:relative; z-index:2; max-width:760px; padding:0 12px; }
+.team-banner-content h2{ font-size:2.4rem; margin:0; font-weight:800; }
+.team-banner-content p{ margin-top:10px; color:#eee; }
+.start-btn{
+  margin-top:14px; padding:10px 22px; border:2px solid #fff;
+  color:#fff; text-decoration:none; border-radius:6px; font-weight:600;
+}
+
+/* TABS */
+.ib-buttons-section{ display:flex; justify-content:center; margin-top:20px; }
+.ib-buttons-container{
+  max-width:var(--content-max); width:100%;
+  display:flex; gap:36px; padding:0 24px;
+}
+.ib-btn{
+  cursor:pointer; padding-bottom:6px;
+  border-bottom:2px solid transparent;
+  font-weight:600; text-decoration:none; color:#222;
+}
+.ib-btn.active{ color:var(--blue); border-color:var(--blue); }
+
+/* TAB CONTENT */
+.tab-content{ display:none; }
+.tab-content.active{ display:block; }
+.ib-content{ margin:30px auto; }
+
+/* ACCORDION */
+.accordion-item{
+  border:1px solid #ddd; border-radius:8px; margin-top:12px;
+  background:#fff; overflow:hidden;
+}
+.accordion-header{
+  padding:16px; display:flex; justify-content:space-between;
+  cursor:pointer;
+}
+.acc-left{ display:flex; gap:12px; align-items:center; }
+.acc-number{ font-weight:800; color:#b85b8c; }
+.acc-title{ font-weight:700; }
+.accordion-arrow{ transition:0.3s; }
+.accordion-item.open .accordion-arrow{ transform:rotate(180deg); }
+.accordion-body{
+  max-height:0; overflow:hidden;
+  transition:max-height .35s ease;
+  padding:0 16px;
+}
+.accordion-item.open .accordion-body{
+  padding:16px;
+}
+
+/* ========================= FOOTER (EXACT BLOG FOOTER) ========================= */
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 60px 0 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  width: 100% !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.footer-column h3 {
+  color: #d4a017;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  color: #ccc;
+  font-size: 0.97rem;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.social-links a {
+  color: #fff;
+  margin-right: 15px;
+  font-size: 1.1rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 45px;
+  padding-top: 15px;
+  text-align: center;
+  color: #bbb;
+  font-size: 0.9rem;
+}
+
+.footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+
+    <div class="logo-area">
+      <a href="index.html">
+        <img src="Logo.jpg" class="header-logo">
+      </a>
+    </div>
+
+      <nav class="nav">
+        <ul class="menu">
+
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+
+        </ul>
+      </nav>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="close-btn" onclick="toggleMenu()">×</div>
+    <ul>
+      <li><a href="About us.html">About Us</a></li>
+      <li><a href="Overview.html">Investment Banking</a></li>
+      <li><a href="Transaction.html">Transaction</a></li>
+      <li><a href="Resources.html">Resources</a></li>
+      <li><a href="Pitch to us.html" class="contact-pill">Pitch to Us</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<script>
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('active');
+}
+</script>
+
+
+<!-- BANNER -->
+<section class="team-banner">
+  <div class="team-banner-overlay"></div>
+  <div class="team-banner-content">
+    <h2>Financial Advisory</h2>
+    <p>Innovative & out of the box thinking" we provide bespoke advisory services to help you achieve success in every journey.</p>
+    <a href="Pitch to us.html" class="start-btn">START A CONVERSATION</a>
+  </div>
+</section>
+
+<!-- TABS -->
+<section class="ib-buttons-section">
+  <div class="ib-buttons-container">
+    <a class="ib-btn active" data-tab="capital">Indirect Tax Services</a>
+    <a class="ib-btn" data-tab="merger">Direct Tax Services</a>
+    <a class="ib-btn" data-tab="private">CFO Services</a>
+  </div>
+</section>
+
+<!-- TAB CONTENT -->
+<div class="ib-content">
+
+  <!-- Indirect Tax Services -->
+  <div class="tab-content active" id="capital">
+    <div style="display:flex; align-items:flex-start; gap:40px;">
+      
+      <div style="flex:1;">
+        <h2 style="font-size:28px; font-weight:700;">Indirect Tax Services</h2>
+        <p>
+        A dedicated team of multi-disciplinary professionals with extensive expertise in GST, customs, and indirect tax advisory,
+        delivering end-to-end compliance, planning, and optimisation. Our specialists provide strategic insights across diverse industries
+        and geographies, ensuring businesses navigate complex tax frameworks efficiently while maximising value and minimising risk.
+        </p>
+
+        <ul style="margin-top:15px; line-height:1.8;">
+          <li>GST Advisory and Compliance.</li>
+          <li>GST Compilance.</li>
+          <li>Representation in GST Audits And Assessments.</li>
+          <li>GST Litigation Support.</li>
+          <li>Advisory on Customs Duty and Foreign Trade Policy.</li>
+          <li>Assistance with SEZ and Export - Import Regulations.</li>
+          <li>Assistance GST Refund.</li>
+          <li>Industry - Sepcific GST Consulting and Optimization.</li>
+        </ul>
+
+        <a href="#" style="
+          display:inline-block; 
+          margin-top:25px; 
+          padding:10px 22px; 
+          border:1.5px solid #000; 
+          border-radius:25px;
+          text-decoration:none;
+          color:#000;
+          font-weight:600;">
+          BACK TO TABS
+        </a>
+      </div>
+
+      <div style="flex:1; display:flex; justify-content:center;">
+        <img src="IMG_5628.JPG" style="width:100%; max-width:620px; border-radius:6px;">
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Direct Tax Services -->
+  <div class="tab-content" id="merger">
+    <div style="display:flex; align-items:flex-start; gap:40px;">
+
+      <div style="flex:1;">
+        <h2 style="font-size:28px; font-weight:700;">Direct Tax Services</h2>
+
+        <p>
+        Direct taxation plays a critical role in shaping a company’s financial strategy and compliance 
+        framework, making robust direct tax advisory essential for sustainable business growth.
+        <br><br>
+         Our proactive team is dedicated to addressing clients’ challenges, offering timely guidance,
+         and delivering precise, world-class execution across tax planning, assessments, litigation support, 
+         and regulatory compliance.
+        </p>
+
+        <ul style="margin-top:15px; line-height:1.8;">
+          <li>Corporate Tax Planning and Compilance.</li>
+          <li>Transfer Pricing Documentation and Advisory.</li>
+          <li>Litigation Services for Income Tax Disputes.</li>
+          <li>Tax Audits and Certifications.</li>
+          <li>Advisory on International Taxation,including Double Tax Avoidance Agreements (DTAA).</li>
+          <li>Tax Structuring for Merger & Acquistions(M&A).</li>
+          <li>Assisstance with Tax Return Filings and TDS Compilance.</li>
+          <li>Advisory on Inbound and Outbound Investment.</li>
+          <li>From 15CB Certification.</li>
+        </ul>
+
+        <a href="#" style="
+          display:inline-block; 
+          margin-top:25px; 
+          padding:10px 22px; 
+          border:1.5px solid #000; 
+          border-radius:25px;
+          text-decoration:none;
+          color:#000;
+          font-weight:600;">
+          BACK TO TABS
+        </a>
+      </div>
+
+      <div style="flex:1; display:flex; justify-content:center;">
+        <img src="IMG_5624.JPG" style="width:100%; max-width:620px; border-radius:6px;">
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- CFO Services -->
+  <div class="tab-content" id="private">
+    <div style="display:flex; align-items:flex-start; gap:40px;">
+
+      <div style="flex:1;">
+        <h2 style="font-size:28px; font-weight:700;">CFO Services</h2>
+
+        <p>
+         We work to enhance financial efficiency within your organisation, establish a robust governance
+         framework, strengthen performance management, and build long-term structures that support strategic
+         growth and succession planning.
+          <br><br>
+          Every engagement with us delivers actionable financial insights, seamless operational support, and
+          frameworks that empower leadership to make confident, data-driven decisions.
+        </p>
+
+        <ul style="margin-top:15px; line-height:1.8;">
+          <li>Virtual CFO - A customized solution to SME feeling gap of CFO.</li>
+          <li>Strategic Planning and Financial Forecasting.</li>
+          <li>Budgetting and Variance Analysis.</li>
+          <li>Development and Implementation of Accounting Systems.</li>
+          <li>Cash Flow and Working Capital Management.</li>
+          <li>Financial Reporting and MIS Development.</li>
+          <li>Risk Assessment and Mitigation Strategies.</li>
+          <li>Taxation and Compilance Management.</li>
+          <li>Support for Fundraising and Investor Relations.</li>
+          <li>Design and Implementation of Internal Controls and SOPs.</li>
+          <li>Business Process Optimization and Cost Management.</li>
+        </ul>
+
+        <a href="#" style="
+          display:inline-block; 
+          margin-top:25px; 
+          padding:10px 22px; 
+          border:1.5px solid #000; 
+          border-radius:25px;
+          text-decoration:none;
+          color:#000;
+          font-weight:600;">
+          BACK TO TABS
+        </a>
+      </div>
+
+      <div style="flex:1; display:flex; justify-content:center;">
+        <img src="Corporate Advisory.JPG" style="width:100%; max-width:620px; border-radius:6px;">
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<!-- END ib-content -->
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+<script>
+document.getElementById("year").innerText = new Date().getFullYear();
+</script>
+
+<script>
+/* Tabs */
+document.querySelectorAll('.ib-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.ib-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    let tab=btn.getAttribute('data-tab');
+    document.querySelectorAll('.tab-content').forEach(tc=>tc.classList.remove('active'));
+    document.getElementById(tab).classList.add('active');
+  });
+});
+
+/* Accordion */
+document.querySelectorAll('.accordion-item').forEach(item=>{
+  const head=item.querySelector('.accordion-header');
+  const body=item.querySelector('.accordion-body');
+  head.addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.accordion-item').forEach(i=>{
+      i.classList.remove('open');
+      i.querySelector('.accordion-body').style.maxHeight=null;
+    });
+    if(!open){
+      item.classList.add('open');
+      body.style.maxHeight=body.scrollHeight+'px';
+    }
+  });
+});
+</script>
+
+
+
+</body>
+</html>

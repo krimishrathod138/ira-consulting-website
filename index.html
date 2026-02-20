@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IRA Consulting & Advisors LLP</title>
+
+  <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <!-- Google font + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />  
+  <style>
+
+  .header {
+  background: #ffffff !important;   /* full white */
+  border-bottom: 2px solid rgba(212,160,23,0.25); /* keep thin gold border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+
+/* ========== HOME PAGE ONLY - CUSTOM BANNER IMAGE ========== */
+
+#home-banner {
+  background-image: url('IMG_5624.JPG') !important; /* replace with your image */
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+/* REMOVE BLUE FILTER FROM HOME PAGE BANNER ONLY */
+#home-banner .team-banner-overlay {
+  background: none !important;
+}
+/* ========== INCREASE HOME PAGE BANNER SIZE ========== */
+
+#home-banner {
+  height: 620px !important;        /* Increase banner height */
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  position: relative;
+}
+
+/* Adjust content position so text stays centered */
+#home-banner .team-banner-content {
+  padding-top: 180px !important;   /* Move text down */
+}
+
+#home-banner h2 {
+  font-size: 3rem !important;       /* Bigger heading */
+}
+
+#home-banner p {
+  font-size: 1.2rem !important;     /* Bigger paragraph */
+  max-width: 650px;
+}
+/* ===== PREMIUM HOMEPAGE BUTTON (VC STYLE) ===== */
+.start-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: #000;
+  color: #fff !important;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 1px;
+  border: 1px solid rgba(255,255,255,0.18);
+  transition: 0.3s ease;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.28);
+}
+
+.start-btn:hover {
+  background: #111;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+
+.start-btn::after {
+  content: "→";
+  font-size: 1.2rem;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover::after {
+  transform: translateX(6px);
+}
+
+/* ===================== HERO SLIDER ===================== */
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+/* Text Content */
+.hero-content {
+  position: absolute;
+  z-index: 10;
+  left: 50%;
+  bottom: 140px;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 90%;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 650px;
+  margin: 10px auto 25px;
+}
+
+/* Remove blue overlay for slider */
+.hero-slider::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.25); /* slight dark tint (optional) */
+  z-index: 1;
+}
+
+
+.footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+.deal-link {
+  text-decoration: none !important;
+  color: inherit !important;
+  display: block;
+}
+
+
+  </style>
+</head>
+<body>
+
+  
+<!-- ====== HEADER ====== -->
+<header class="header">
+  <div class="header-container">
+    <div class="logo-area">
+      <img src="Logo.jpg" alt="IRA Consulting Logo" class="header-logo">
+      <div class="logo-text">
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="nav">
+     <ul class="menu">
+  
+  
+
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="IPO Advisory.html">IPO Advisory</a>
+      <a href="Debt Syndication.html">Debt Syndication</a>
+      <a href="Financial Advisory.html">Financial Advisory</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+</ul>
+
+    </nav>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Slide Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="close-btn" id="closeMenu">&times;</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#latest-deals">Live Deals</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section id="home-banner" class="hero-slider">
+
+  <!-- Slides -->
+  <div class="hero-slide active" style="background-image: url('IMG_5624.JPG');"></div>
+  <div class="hero-slide" style="background-image: url('IMG_5628 copy.JPG');"></div>
+  <div class="hero-slide" style="background-image: url('Structured finance.JPG');"></div>
+
+  <!-- Banner Content -->
+  <div class="hero-content">
+    <h2>Mid-Market Investment Banking</h2>
+    <p>Advisors of choice to mid-market businesses,family offices, and leading investors seeking tailored investment banking solutions.</p>
+    <a href="our philosophy.html" class="start-btn">About Our Firm</a>
+  </div>
+</section>
+
+
+  <!-- SERVICES -->
+<section id="services" class="services-section">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+
+
+    <div class="services-grid">      
+      <div class="service-box">
+        <img src="https://images.unsplash.com/photo-1523958203904-cdcb402031fd?auto=format&fit=crop&w=800&q=80" alt="Investment Banking" loading="lazy">
+        <div class="service-content">
+          <h3>Investment Banking</h3>
+          <p>We provide expert investment banking solutions including M&A advisory, capital raising, and strategic consulting.</p>
+        </div>
+      </div>
+      
+
+      <div class="service-box">
+         <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Corporate Advisory" loading="lazy">
+        <div class="service-content">
+          <h3>Corporate Advisory</h3>
+          <p>Our advisory services help organizations with restructuring, governance, and business performance improvement.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=800&q=80" alt="Asset Management" loading="lazy">
+        <div class="service-content">
+          <h3>IPO Advisory</h3>
+          <p>We manage and optimize investment portfolios with strategies tailored to meet clients’ long-term objectives.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+         <img src="Investmentbanking.png.JPG" alt="Structured Finance" loading="lazy">
+        <div class="service-content">
+          <h3>Debt Syndication</h3>
+          <p>We offer structured financing solutions that ensure flexibility, efficiency, and risk optimization for complex deals.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== TEST: INDUSTRY BOXES (VISIBLE HORIZONTAL ROW) ===== -->
+<section class="industries-section" style="background:#fff;padding:30px 0;border-top:1px solid #eee;border-bottom:1px solid #eee;">
+  <div class="industries-wrapper" style="display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:16px;overflow-x:auto;overflow-y:hidden;padding:10px 15px;scroll-behavior:smooth;">
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Bio - Technology</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Real Estate</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Finance</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Education</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">AI and Technology</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Automobile</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Sustainability</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Service</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Healthcare</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Infrastructure</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Energy</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Manufacturing</div>
+    <div class="industry-box" style="flex:0 0 auto;border:1px solid #ccc;border-radius:8px;background:#fff;color:#0e4c92;padding:10px 20px;font-weight:600;white-space:nowrap;">Media</div>
+  </div>
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section achievements-section">
+  <div class="container">
+    <h2 class="section-title">Our Achievements in Numbers</h2>
+
+    <div class="achievements-grid">
+
+      <div class="achievement-box">
+        <i class="fas fa-user-friends"></i>
+        <h3 class="counter" data-target="150">0</h3>
+        <p>Clients Served</p>
+      </div>
+
+      <div class="achievement-box">
+        <i class="fas fa-hand-holding-dollar"></i>
+        <h3 class="counter" data-target="10">0</h3>
+        <p>Funding Transactions</p>
+      </div>
+
+      <div class="achievement-box">
+        <i class="fas fa-network-wired"></i>
+        <h3 class="counter" data-target="100">0</h3>
+        <p>Investor Network</p>
+      </div>
+
+      <div class="achievement-box">
+        <i class="fas fa-users-cog"></i>
+        <h3 class="counter" data-target="100">0</h3>
+        <p>Dedicated Team</p>
+      </div>
+
+      <div class="achievement-box">
+        <i class="fas fa-building"></i>
+        <h3 class="counter" data-target="4">0</h3> 
+        <p>Offices</p>
+      </div>
+
+      <div class="achievement-box">
+        <i class="fas fa-industry"></i>
+        <h3 class="counter" data-target="150">0</h3>
+        <p>Industries Covered</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- LATEST DEALS -->
+  <section id="latest-deals" class="section deals-section">
+    <div class="container">
+      <h2 class="section-title">Latest Deals</h2>
+
+      <div class="deals-grid">
+
+                <article class="deal-card highlight">
+          <div class="deal-media">
+            <img src="Toffecofee.png" alt="Hi-Tech Pipes" loading="lazy">
+          </div>
+          <div class="deal-body">
+            <h3>Toffee Coffee Roasters</h3>
+            <p class="muted">Manufacturing ERW steel tubes — raised ₹5,000 Mn through QIP with oversubscription.</p>
+            <span class="deal-footer muted">Advisor to Transaction</span>
+          </div>
+        </article>
+
+        <article class="deal-card">
+          <div class="deal-media">
+            <img src="quid cash.jpg" alt="Sanstar" loading="lazy">
+          </div>
+          <div class="deal-body">
+            <h3>Quid Cash</h3>
+            <p class="muted">B2B Supply chain fintech company - Raised ₹150 cr in a mix of debt & equity from a leading family office based out of mumbai.</p>
+            <span class="deal-footer muted">Lead Investment Banker</span>
+          </div>
+        </article>
+
+        <article class="deal-card">
+          <div class="deal-media">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Quality Power">          </div>
+          <div class="deal-body">
+            <h3>Too Be Announced soon </h3>
+            <p class="muted">----------------</p>
+            <span class="deal-footer muted">Sole Book Running Lead Manager</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-inner">
+      <div class="contact-card">
+       <h2 class="section-title">Get in Touch</h2>
+
+        <form id="contactForm">
+          <input name="name" placeholder="Full name" required>
+          <input name="email" type="email" placeholder="Email" required>
+          <textarea name="message" placeholder="Message" rows="5" required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <div class="map-card">
+  <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.7693133413396!2d72.87054561490455!3d19.11262068707368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c829f73e06b1%3A0x77d68f0fb7f366d3!2sPhenomenal%20House%2C%20Marol%2C%20Andheri%20East%2C%20Mumbai%2C%20Maharashtra%20400059!5e0!3m2!1sen!2sin!4v1707999999999!5m2!1sen!2sin" 
+  width="100%" 
+  height="380" 
+  style="border:0; border-radius:10px;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+  <div class="office-location-box">
+  <div class="location-pin">📍</div>
+  <div class="location-text">
+    <strong>IRA Consulting & Advisors LLP</strong><br>
+    Phenomenal House, 4th Floor, Marol Naka,<br>
+    Andheri-East, Mumbai, Maharashtra 400059
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== NEWSLETTER SECTION ===== -->
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <h2>Subscribe to our Newsletter</h2>
+    <p>Stay updated with the latest news and insights from our team.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/company/iraconsulting/"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const wrapper = document.querySelector(".industries-wrapper");
+  if (!wrapper) return;
+  if (wrapper.dataset.looped) return;
+  wrapper.dataset.looped = "true";
+
+  // remove scroll behaviour that blocks animation
+  wrapper.style.overflow = "visible";
+  wrapper.style.scrollBehavior = "auto";
+
+  // duplicate content twice for a seamless loop
+  const content = wrapper.innerHTML;
+  wrapper.innerHTML = content + content;
+
+  // wait a moment for rendering, then compute width and apply animation
+  requestAnimationFrame(() => {
+    const totalWidth = wrapper.scrollWidth / 2; // width of original content
+    const pxPerSec = 120;                       // control speed
+    const duration = Math.max(totalWidth / pxPerSec, 20); // seconds
+
+    // create dynamic animation that loops both copies seamlessly
+    const style = document.createElement("style");
+    style.textContent = `
+      @keyframes industriesLoopDynamic {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-${totalWidth}px); }
+      }
+      .industries-wrapper {
+        display: inline-flex !important;
+        animation: industriesLoopDynamic ${duration}s linear infinite;
+      }
+    `;
+    document.head.appendChild(style);
+  });
+});
+</script>
+
+
+
+
+     <script>
+    // Smooth Scroll for "Get in Touch" button
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    // Auto update year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+    <script src="script.js"></script>
+    <script>
+    document.addEventListener("scroll", () => {
+  document.querySelectorAll(".reveal").forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 100) {
+      el.classList.add("visible");
+    }
+  });
+});
+</script>
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const payload = {
+    name: document.getElementById("name").value,
+    email: document.getElementById("email").value,
+    phone: document.getElementById("phone").value,
+    message: document.getElementById("message").value
+  };
+
+  const res = await fetch("http://localhost:5000/api/contact", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  });
+
+  const data = await res.json();
+  alert(data.message);
+});
+</script>
+
+
+<script>
+async function subscribeNewsletter(){
+  const email = document.getElementById("newsletterEmail").value;
+
+  const res = await fetch("http://localhost:5000/api/subscribe", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email })
+  });
+
+  const data = await res.json();
+  alert(data.message);
+}
+</script>
+
+<script>
+let slideIndex = 0;
+const slides = document.querySelectorAll(".hero-slide");
+
+function changeSlide() {
+  slides.forEach(slide => slide.classList.remove("active"));
+  slideIndex = (slideIndex + 1) % slides.length;
+  slides[slideIndex].classList.add("active");
+}
+
+
+setInterval(changeSlide, 4000);
+</script>
+
+</body>
+</html>

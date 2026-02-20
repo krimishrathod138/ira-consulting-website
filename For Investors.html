@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investment Banking Asset Management</title>
+    <link rel="icon" type="image/png" href="Screenshot_2026-02-17_at_17.25.13-removebg-preview.png">
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+
+<style>
+
+      .footer-column {
+  text-align: left;            /* Fix alignment */
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.55;           /* stops text from shifting */
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+
+/* Alignment containers */
+.header-container, .footer-container, .ib-content {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* BANNER */
+.team-banner{
+  position:relative; height:360px;
+  background:url('Structured finance.JPG') center/cover no-repeat;
+  display:flex; justify-content:center; align-items:center;
+  text-align:center; color:#fff;
+}
+.team-banner-overlay{ position:absolute; inset:0; background:rgba(0,0,0,0.55); }
+.team-banner-content{ position:relative; z-index:2; max-width:760px; padding:0 12px; }
+.team-banner-content h2{ font-size:2.4rem; margin:0; font-weight:800; }
+.team-banner-content p{ margin-top:10px; color:#eee; }
+.start-btn{
+  margin-top:14px; padding:10px 22px; border:2px solid #fff;
+  color:#fff; text-decoration:none; border-radius:6px; font-weight:600;
+}
+
+/* TABS */
+.ib-buttons-section{ display:flex; justify-content:center; margin-top:20px; }
+.ib-buttons-container{
+  max-width:var(--content-max); width:100%;
+  display:flex; gap:36px; padding:0 24px;
+}
+.ib-btn{
+  cursor:pointer; padding-bottom:6px;
+  border-bottom:2px solid transparent;
+  font-weight:600; text-decoration:none; color:#222;
+}
+.ib-btn.active{ color:var(--blue); border-color:var(--blue); }
+
+/* TAB CONTENT */
+.tab-content{ display:none; }
+.tab-content.active{ display:block; }
+.ib-content{ margin:30px auto; }
+
+/* ===== NBFC ACCORDION EXACT PANTOMATH STYLE ===== */
+
+.nbfc-accordion {
+  width: 100%;
+  max-width: 900px;
+  margin: 60px auto;
+  font-family: Inter, sans-serif;
+}
+
+.nbfc-item {
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 20px 26px;
+  margin-bottom: 18px;
+  cursor: pointer;
+  border: 1px solid #e6e6e6;
+  transition: 0.3s ease;
+}
+
+.nbfc-item:hover {
+  background: #f2f2f2;
+}
+
+.nbfc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nbfc-num {
+  color: #166495;
+  font-weight: 700;
+  margin-right: 14px;
+}
+
+.nbfc-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nbfc-arrow {
+  transition: 0.3s ease;
+  font-size: 20px;
+}
+
+.nbfc-item.active .nbfc-arrow {
+  transform: rotate(180deg);
+}
+
+.nbfc-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease;
+  padding-left: 42px;
+  color: #444;
+  line-height: 1.7;
+}
+
+.nbfc-disclaimer {
+  max-width: 900px;
+  margin: 40px auto 80px;
+  padding: 20px 10px;
+  font-family: Inter, sans-serif;
+  color: #555;
+  line-height: 1.7;
+  font-size: 14.8px;
+}
+
+.nbfc-disclaimer strong {
+  font-weight: 700;
+  color: #000;
+}
+
+/* NBFC Intro Section (Exact Pantomath Style) */
+
+.nbfc-intro {
+  max-width: 900px;
+  margin: 50px auto 40px;
+  padding: 0 10px;
+  text-align: left;
+  font-family: Inter, sans-serif;
+}
+
+.nbfc-intro p {
+  margin: 0;
+  padding: 6px 0;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.nbfc-line1 {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.nbfc-line2 {
+  margin-bottom: 35px;
+  font-weight: 400;
+  color: #555;
+}
+
+
+
+
+/* AIF Section Styling */
+.aif-section {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+  font-family: Inter, sans-serif;
+}
+
+.aif-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #12688a;
+  margin-bottom: 20px;
+}
+
+.aif-text {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.aif-subtitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #056183;
+  margin-bottom: 12px;
+}
+
+/* Themes Section */
+.aif-themes {
+  max-width: 1200px;
+  margin: 70px auto;
+  padding: 0 20px;
+}
+
+.aif-theme-title {
+  text-align: center;
+  font-size: 32px;
+  color: #5b85b8;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.themes-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.theme-box {
+  width: 300px;
+  text-align: center;
+}
+
+.theme-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.theme-heading {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.theme-text {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+
+
+/* ========================= FOOTER (EXACT BLOG FOOTER) ========================= */
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 60px 0 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  width: 100% !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.footer-column h3 {
+  color: #d4a017;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  color: #ccc;
+  font-size: 0.97rem;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.social-links a {
+  color: #fff;
+  margin-right: 15px;
+  font-size: 1.1rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 45px;
+  padding-top: 15px;
+  text-align: center;
+  color: #bbb;
+  font-size: 0.9rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+
+    <div class="logo-area">
+      <a href="index.html">
+        <img src="Logo.jpg" class="header-logo">
+      </a>
+    </div>
+
+      <nav class="nav">
+        <ul class="menu">
+
+          <li class="dropdown">
+  <!-- ABOUT US DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">About Us</a>
+    <ul class="dropdown-menu">
+      <li><a href="our philosophy.html">Our Philosophy</a></li>
+      <li><a href="Boards of Advisors.html">Boards of Advisors</a></li>
+      <li><a href="leadership team.html">Leadership Team</a></li>
+    </ul>
+  </li>
+
+  <!-- Services DROPDOWN -->
+  <li class="dropdown">
+    <a href="#">Services</a>
+    <ul class="dropdown-menu">
+      <a href="Overview.html">Investment Banking</a>
+      <a href="Corporate Advisory.html">Corporate Advisory</a>
+      <a href="Asset Management.html">Asset Management</a>
+      <a href="Structured Finance.html">Structured Finance</a>
+    </ul>
+  </li>
+
+  <!-- Transaction DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Transaction</a>
+    <ul class="dropdown-menu">
+      <li><a href="Deal Announcements.html">Deal Announcements</a></li>
+    </ul>
+  </li>
+  
+
+ 
+
+    <!-- Blogs DROPDOWN -->
+   <li class="dropdown">
+    <a href="#">Resources</a>
+    <ul class="dropdown-menu">
+      <li><a href="Blogs.html">Blogs</a></li>
+      <li><a href="News letter.html">Newsletter</a></li>
+    </ul>
+  </li>
+
+
+
+
+  <li><a href="Pitch to us.html" class="contact-pill">Pitch to us</a></li>
+
+        </ul>
+      </nav>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="close-btn" onclick="toggleMenu()">×</div>
+    <ul>
+      <li><a href="About us.html">About Us</a></li>
+      <li><a href="Overview.html">Investment Banking</a></li>
+      <li><a href="Transaction.html">Transaction</a></li>
+      <li><a href="Resources.html">Resources</a></li>
+      <li><a href="Pitch to us.html" class="contact-pill">Pitch to Us</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<script>
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('active');
+}
+</script>
+
+
+<!-- BANNER -->
+<section class="team-banner">
+  <div class="team-banner-overlay"></div>
+  <div class="team-banner-content">
+    <h2>For Investors</h2>
+    <p>Stay informed with the latest financial reports, governance details, and strategic updates crafted for investors.</p>
+  </div>
+</section>
+
+
+
+<section class="aif-section">
+  <h2 class="aif-title">
+   Investor Relations
+  </h2>
+
+  <p class="aif-text">
+   At IRA Consulting, we are committed to fostering long-term value and maintaining transparent communication with our investors. Our strategic approach focuses on sustainable growth, strong governance, and prudent financial management. We aim to provide investors with clear insights into our business performance, market positioning, and long-term vision so they can make informed decisions with confidence.
+  </p>
+
+  <h3 class="aif-subtitle">Together We Build Dreams</h3>
+
+  <p class="aif-text">
+    We strive to build trusted relationships by offering timely updates, detailed financial reports, and a comprehensive view of our operational progress. Through continuous innovation and a forward-thinking business strategy, we create opportunities for stable and responsible investments. Our investors are an integral part of our journey, and we ensure they are equipped with the knowledge and support needed to grow alongside us.
+  </p>
+</section>
+
+
+
+
+<section class="aif-themes">
+  <h2 class="aif-theme-title">Our Investment Themes</h2>
+
+  <div class="themes-container">
+
+    <!-- Theme 1 -->
+    <div class="theme-box">
+      <img src="IMG_5628 copy.JPG" class="theme-img">
+      <h3 class="theme-heading">Make in India</h3>
+      <p class="theme-text">
+        We back entrepreneurs and businesses who focus on nation building initiatives by investing 
+        in companies taking Make in India initiatives.
+      </p>
+    </div>
+
+    <!-- Theme 2 -->
+    <div class="theme-box">
+      <img src="IMG_5628 copy.JPG" class="theme-img">
+      <h3 class="theme-heading">Consumer Goods & Trade (Focus: Rural Consumption)</h3>
+      <p class="theme-text">
+        We strive to build socially responsible business with emphasis on Rural Upliftment through 
+        active investments in consumer goods & trade sector.
+      </p>
+    </div>
+
+    <!-- Theme 3 -->
+    <div class="theme-box">
+      <img src="IMG_5624.JPG" class="theme-img">
+      <h3 class="theme-heading">Impact Investing</h3>
+      <p class="theme-text">
+        We back purpose-driven entrepreneurs who optimize financial returns by positive social and 
+        environmental impacts.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+ <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>IRA Consulting</h3>
+          <ul>
+            <li><a href="Boards of Advisors.html">Our Organization</a></li>
+            <li><a href="For Investors.html">For Investors</a></li>
+            <li><a href="For Business Owners.html">For Business Owners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="Overview.html">Investment Banking</a></li>
+            <li><a href="Corporate Advisory.html">Corporate Advisory</a></li>
+            <li><a href="IPO Advisory.html">IPO Advisory</a></li>
+            <li><a href="Debt Syndication.html">Debt Syndication</a></li>
+            <li><a href="Financial Advisory.html">Financial Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>IRA Consulting & Advisors LLP</li>
+            <li>Email: deals@iraconsulting.in</li>
+            <li>Phone: +91 72957342</li>
+            <li>LLPIN: AAL-8364</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="Privacy Policy.html">Privacy Policy</a> |
+          <a href="Disclaimer.html">Disclaimer</a> |
+          <a href="Terms of Use.html">Terms of Use</a> |
+          <a href="Feedback.html">Feedback</a>
+        </div>
+        <p>© <span id="year"></span> IRA Consulting & Advisors LLP. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+<script>
+document.getElementById("year").innerText = new Date().getFullYear();
+</script>
+
+<script>
+/* Tabs */
+document.querySelectorAll('.ib-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.ib-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    let tab=btn.getAttribute('data-tab');
+    document.querySelectorAll('.tab-content').forEach(tc=>tc.classList.remove('active'));
+    document.getElementById(tab).classList.add('active');
+  });
+});
+
+/* Accordion */
+document.querySelectorAll(".nbfc-item").forEach(item => {
+  const content = item.querySelector(".nbfc-content");
+
+  item.addEventListener("click", () => {
+    const isOpen = item.classList.contains("active");
+
+    document.querySelectorAll(".nbfc-item").forEach(i => {
+      i.classList.remove("active");
+      i.querySelector(".nbfc-content").style.maxHeight = null;
+    });
+
+    if (!isOpen) {
+      item.classList.add("active");
+      content.style.maxHeight = content.scrollHeight + "px";
+    }
+  });
+});
+</script>
+
+</body>
+</html>
